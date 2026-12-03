@@ -12,7 +12,7 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Courses — Chris Chester</title>
-<meta name="description" content="Communication, leadership, AI adoption and data storytelling courses for organisations. In-house or online, in English, for groups of up to 12.">
+<meta name="description" content="Courses for the problems technical teams run into: explaining their work, leading people and adopting AI. In-house or online, in English, for groups of up to 12.">
 <link rel="canonical" href="https://chrischesterconsulting.com/courses.html">
 <link rel="alternate" hreflang="en" href="https://chrischesterconsulting.com/courses.html">
 <link rel="alternate" hreflang="es" href="https://chrischesterconsulting.com/es/courses.html">
@@ -430,6 +430,15 @@
     align-self: flex-start; font-size: 0.75rem; font-weight: 500; color: var(--teal);
     background: var(--teal-lt); border-radius: 3px; padding: 0.22rem 0.5rem; margin-bottom: 0.9rem;
   }
+  .course-path { padding: 4.5rem 0 3.5rem; background: var(--paper-warm); border-bottom: 1px solid var(--border); scroll-margin-top: 60px; }
+  .path-head { max-width: 680px; margin-bottom: 2.25rem; }
+  .path-head .sec-title { margin-bottom: 0.75rem; }
+  .path-kicker { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.75rem; }
+  .flagship-wrap { max-width: 860px; }
+  .course-flagship { border: 1px solid var(--border-mid); border-left: 4px solid var(--accent); box-shadow: 0 2px 14px rgba(28,26,22,0.05); }
+  .course-flagship .course-title { font-size: 1.4rem; }
+  .family-sub { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; color: var(--ink); margin-bottom: 0.6rem; }
+  .course-family { padding: 3.5rem 0; }
   .js .course-family.is-collapsed .course-extra { display: none; }
   .course-card[id] { scroll-margin-top: 80px; }
   .course-more-wrap { display: none; margin-top: 1.5rem; }
@@ -522,17 +531,16 @@
     <li><a href="index.html">Home</a></li>
     <li class="nav-dd"><a href="courses.html" class="active">Courses</a>
     <ul class="nav-dd-menu">
-      <li><a href="courses.html#communication">Communication</a></li>
-      <li><a href="courses.html#leadership">Leadership and executive</a></li>
-      <li><a href="courses.html#ai-adoption">AI adoption</a></li>
-      <li><a href="courses.html#data-storytelling">Data storytelling</a></li>
+      <li><a href="courses.html#explain">Explain: communication and data</a></li>
+      <li><a href="courses.html#lead">Lead: leadership</a></li>
+      <li><a href="courses.html#adopt">Adopt: AI adoption</a></li>
     </ul>
     </li>
     <li><a href="about.html">About</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
     <li><a href="faq.html">FAQ</a></li>
     <li><a href="contact.html">Contact</a></li>
-    <li><a href="es/courses.html" class="nav-lang">ES</a></li>
+    <!-- ES hidden until the Spanish pages are rewritten: <li><a href="es/courses.html" class="nav-lang">ES</a></li> -->
   </ul>
 </nav>
 
@@ -540,25 +548,60 @@
 <div class="page-wrap">
   <div class="about-hero courses-hero reveal">
     <div>
-      <h1 class="about-h1">Communication, Leadership, AI Adoption and Data Storytelling courses<em>Built around the presentations, emails, stakeholders and decisions your people already have.</em></h1>
+      <h1 class="about-h1">Courses for the problems technical teams run into<em>Built around the presentations, emails, stakeholders and decisions your people already have.</em></h1>
       <p class="about-lead">
-        Every course works with participants' own material, so what they practise is the work they go back to. Groups of up to 12. Private one-to-one workshops are available in a 2-day format.
+        Pick the problem first. Each path starts with the course most teams need; the rest go deeper or wider. Every course works with participants' own material, so what they practise is the work they go back to. Groups of up to 12. Private one-to-one workshops are available in a 2-day format.
       </p>
       <ul class="family-jump">
-        <li><a href="#communication">Communication</a></li>
-        <li><a href="#leadership">Leadership and executive</a></li>
-        <li><a href="#ai-adoption">AI adoption</a></li>
-        <li><a href="#data-storytelling">Data storytelling</a></li>
+        <li><a href="#explain">Explain</a></li>
+        <li><a href="#lead">Lead</a></li>
+        <li><a href="#adopt">Adopt</a></li>
       </ul>
     </div>
   </div>
 </div>
 
+<!-- PATH: EXPLAIN -->
+<section class="course-path" id="explain">
+  <div class="page-wrap">
+    <div class="path-head reveal">
+      <p class="path-kicker">Explain · Technical communication and data storytelling</p>
+      <h2 class="sec-title">Good work that doesn&#x27;t turn into decisions.</h2>
+      <p class="body-text">For engineers, IT and data specialists, and anyone who has to get a decision from people outside their field. Start with the flagship. The courses below cover presenting, persuading, writing to clients, stakeholders, strategy and reporting.</p>
+    </div>
+    <div class="flagship-wrap">
+      <article class="course-card course-flagship reveal" id="from-analysis-to-action">
+        <span class="course-badge">Flagship course</span>
+        <h3 class="course-title">From Analysis to Action: Presenting Findings Decision-Makers Act On</h3>
+        <p class="course-promise">Turn findings into a recommendation that busy decision-makers understand, trust and act on.</p>
+        <div class="course-label">The problem</div>
+        <p class="course-text">Your analysts and engineers get the work right. The decision still doesn&#x27;t get made.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Engineers, IT and data specialists, analysts, and BI and finance teams who present results to managers, clients or boards outside their field.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Start from the decision the audience has to make, not from the data they have</li>
+          <li>Turn an analysis into a story: the situation, what changed, what it means, what to do</li>
+          <li>Choose the chart that makes the point, and strip out everything that hides it</li>
+          <li>Explain uncertainty, assumptions and limitations without losing the room&#x27;s confidence</li>
+          <li>Handle challenge from people who don&#x27;t like the answer</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">A presentation built from their own analysis, rehearsed with feedback, and a one-page method for turning the next analysis into a recommendation.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- COMMUNICATION -->
 <section class="course-family is-collapsed" id="communication">
   <div class="page-wrap">
     <div class="family-head reveal">
-      <h2 class="sec-title">Communication</h2>
+      <h3 class="family-sub">Business and corporate communication</h3>
       <p class="body-text">Two kinds of communication, one family. Corporate communication covers the messages an organisation sends as a whole: strategy, reputation, crisis and stakeholder relations. Business communication covers the work people do every day: presenting, persuading, writing to clients and holding the difficult conversation. Every course incorporates participants&#x27; own materials for real-world practice.</p>
     </div>
     <div class="course-grid">
@@ -578,7 +621,7 @@
         <div class="course-label">They take away</div>
         <p class="course-text">A finished, rehearsed presentation of their own, recorded practice with scored feedback, and a method for building the next one.</p>
         <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
           <a href="contact.html" class="text-link">Course outlines available upon request →</a>
         </div>
       </article>
@@ -598,7 +641,7 @@
         <div class="course-label">They take away</div>
         <p class="course-text">A prepared plan for one real conversation from their own work, practised with feedback, and a 90-day plan for the habits they want to change.</p>
         <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
           <a href="contact.html" class="text-link">Course outlines available upon request →</a>
         </div>
       </article>
@@ -618,7 +661,7 @@
         <div class="course-label">They take away</div>
         <p class="course-text">Rewritten versions of their own real correspondence, a set of structures and tested wording for the messages they send most, and an AI prompt library.</p>
         <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
           <a href="contact.html" class="text-link">Course outlines available upon request →</a>
         </div>
       </article>
@@ -638,7 +681,7 @@
         <div class="course-label">They take away</div>
         <p class="course-text">A stakeholder map, a message plan, a running record of promises made and kept, and an engagement plan for a real situation of their own.</p>
         <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
           <a href="contact.html" class="text-link">Course outlines available upon request →</a>
         </div>
       </article>
@@ -658,7 +701,7 @@
         <div class="course-label">They take away</div>
         <p class="course-text">A readiness score for their own organisation, an approval and escalation plan, and a board-level reputation brief written during the course.</p>
         <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
           <a href="contact.html" class="text-link">Course outlines available upon request →</a>
         </div>
       </article>
@@ -678,7 +721,7 @@
         <div class="course-label">They take away</div>
         <p class="course-text">A communication plan for a real priority or change in their own organisation, with message maps and talking points for the managers who will deliver it.</p>
         <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
           <a href="contact.html" class="text-link">Course outlines available upon request →</a>
         </div>
       </article>
@@ -698,7 +741,7 @@
         <div class="course-label">They take away</div>
         <p class="course-text">Their own stalled approval, announcement or proposal, rebuilt, stress-tested and ready to use, and a way to show whether it worked.</p>
         <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
           <a href="contact.html" class="text-link">Course outlines available upon request →</a>
         </div>
       </article>
@@ -710,286 +753,14 @@
   </div>
 </section>
 
-<!-- LEADERSHIP AND EXECUTIVE -->
-<section class="course-family is-collapsed" id="leadership">
-  <div class="page-wrap">
-    <div class="family-head reveal">
-      <h2 class="sec-title">Leadership and executive</h2>
-      <p class="body-text">For leaders whose influence depends on how they communicate: stepping up from expert to leader, holding a message steady under pressure, leading people through change, leading teams that work in a shared language, and developing the experts who train others.</p>
-    </div>
-    <div class="course-grid">
-      <article class="course-card reveal" id="from-expert-to-leader">
-        <h3 class="course-title">From Expert to Leader: The Communication Side of the First Leadership Role</h3>
-        <p class="course-promise">Promoted for being the best specialist in the room. Now judged on what other people deliver.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Engineers, IT and data specialists, and other technical experts in their first or second year leading a team.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Explain decisions upward in business terms, not technical ones</li>
-          <li>Delegate with a brief that gets the result they actually wanted</li>
-          <li>Give feedback to former peers without damaging the relationship</li>
-          <li>Say no to stakeholders and keep their trust</li>
-          <li>Stop being the person who answers every question</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">A worked brief, a feedback conversation already rehearsed, and a list of the tasks and decisions they will hand over first.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-      <article class="course-card reveal">
-        <h3 class="course-title">Message Discipline for Executives and Leadership Roles</h3>
-        <p class="course-promise">Lead through your message: keep it clear, credible and consistent when it travels without you.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Executives, directors, heads of department and country managers, and managers stepping into leadership roles whose decisions are passed on by others.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Turn a strategy into one core message their teams can repeat accurately</li>
-          <li>Lead in writing: board papers, steering notes and announcements that settle a decision</li>
-          <li>Keep their credibility as a leader when they can&#x27;t yet say everything</li>
-          <li>Hold their position under challenge, and handle the conversation that only happens once</li>
-          <li>Cascade a message through their leadership team and check that it landed</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">A worked plan and drafts for a live leadership challenge from their own role, and a 90-day plan for how they will communicate as a leader.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-      <article class="course-card course-extra reveal" id="leading-in-a-shared-language">
-        <h3 class="course-title">Leading Across Cultures in a Shared Language</h3>
-        <p class="course-promise">Your team shares a language. It doesn&#x27;t share the same rules for feedback, disagreement or decisions. Lead so the whole team understands and contributes, not just the native speakers.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Managers and team leaders running multicultural teams in English, whether it&#x27;s their first language or their second or third. Built for mixed-nationality teams in Europe, Gulf organisations with expat workforces, and EU and international bodies.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Spot the idioms, humour and shortcuts that lose half the room</li>
-          <li>Run meetings where everyone understands and contributes, and check understanding without patronising anyone</li>
-          <li>Tell a language problem from a cultural difference or a real disagreement, and respond to each</li>
-          <li>Give feedback, make decisions and set expectations that a mixed team acts on</li>
-          <li>Lead with authority in English, whether it&#x27;s their first language or their third</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">Their own emails and briefings, rewritten to survive translation tools, tired readers and different cultural expectations, plus a personal playbook for leading their team&#x27;s mix of cultures through meetings, feedback and decisions.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-      <article class="course-card course-extra reveal" id="carrying-decisions">
-        <h3 class="course-title">Carrying Decisions You Didn&#x27;t Make: Leading Change from the Middle</h3>
-        <p class="course-promise">The decision came from above. The questions come to you.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Middle managers explaining restructures, new systems, new ways of working or policy changes to their teams.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Explain a decision they didn&#x27;t make, including where they&#x27;d have chosen differently, without undermining it</li>
-          <li>Answer “why” and “what happens to me” without spin or overpromising</li>
-          <li>Hold the line on a decision while taking objections seriously</li>
-          <li>Carry the team&#x27;s real concerns back up in a form leadership will act on</li>
-          <li>Spot change fatigue early and adjust the message</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">A change briefing for a real decision in their organisation, tested against their team&#x27;s likeliest questions.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-      <article class="course-card course-extra reveal" id="train-the-trainer">
-        <h3 class="course-title">Internal Experts: Training the Trainer</h3>
-        <p class="course-promise">Give your internal experts the training skills that make people follow their lead.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Engineers, specialists and senior staff who lead and develop others, and anyone stepping into an internal trainer or team-lead role.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Design sessions around what their people need to be able to do afterwards</li>
-          <li>Run activities that get colleagues practising instead of listening</li>
-          <li>Lead a room with confidence, including a difficult one</li>
-          <li>Check what people have learned, before and after the session</li>
-          <li>Tell the training advice that holds up from the popular myths that don&#x27;t</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">A session of their own, designed, delivered and reviewed with feedback, a full participant manual, and a set of activities they can reuse with their teams.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-    </div>
-    <div class="course-more-wrap">
-      <button type="button" class="course-more" aria-expanded="false" data-more="See 3 more leadership courses" data-less="Show fewer">See 3 more leadership courses</button>
-    </div>
-    <p class="family-note reveal">Also available on request: Hearing Bad News Early (getting the truth up the line), Clear Under Pressure (briefings and handovers for operations teams) and Leading Abroad (for leaders taking over a team in a new country).</p>
-  </div>
-</section>
-
-<!-- AI ADOPTION -->
-<section class="course-family is-collapsed" id="ai-adoption">
-  <div class="page-wrap">
-    <div class="family-head reveal">
-      <h2 class="sec-title">AI adoption</h2>
-      <p class="body-text">For organisations that have the tools but not yet the habits. These courses cover practical AI literacy for every role, briefing AI well and checking what it produces, finding the work worth handing over, writing in English with AI, building the internal champions who spread good practice, and leading teams through the change. They are tool-nonspecific and built around participants&#x27; real tasks.</p>
-    </div>
-    <div class="course-grid">
-      <article class="course-card reveal">
-        <h3 class="course-title">Leading Teams That Hand Work to AI</h3>
-        <p class="course-promise">Lead people through the change: what they fear, what changes in their jobs, and who answers for the result.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Managers, team leads, directors and HR business partners responsible for teams where AI is changing how the work gets done.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Explain the change to their team honestly, including the parts that are uncertain</li>
-          <li>Hear and answer the fears behind resistance, and handle quiet refusal</li>
-          <li>Set team standards for when AI is used, how output is checked, and who signs off</li>
-          <li>Clarify how roles and goals change around what people now contribute</li>
-          <li>Tell genuine adoption from people going through the motions</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">A communication plan for introducing or expanding AI in their own team, a draft of the team&#x27;s working standards, and a check-in routine for the months after the change.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 1, 2 or 3 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-      <article class="course-card reveal">
-        <h3 class="course-title">Briefing AI Well: Judgement, Delegation and Quality Control</h3>
-        <p class="course-promise">Hand work to AI the way you&#x27;d hand it to a capable new colleague: clearly, selectively, and with your name still on the result.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Managers, specialists and professionals in any function who already use AI tools and want consistently better results from them, with less rework and less risk.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Decide which tasks to hand to AI, which to share with it, and which to keep</li>
-          <li>Write a brief that gives AI the context, constraints and standard a good colleague would need</li>
-          <li>Check AI output for errors, invented facts and confident nonsense before anyone else sees it</li>
-          <li>Protect confidential and personal data in everyday AI use</li>
-          <li>Say honestly how AI contributed to their work, to managers, clients and colleagues</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">A personal library of tested briefs for the tasks they do most, a checklist for reviewing AI output, and their own working setup, built and tried on their real work during the course.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-      <article class="course-card course-extra reveal" id="from-wary-to-able">
-        <h3 class="course-title">From Wary to Able: Practical AI Literacy for Every Role</h3>
-        <p class="course-promise">Most people aren&#x27;t against AI. They&#x27;re unsure, and nobody has shown them how it fits their own job.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Staff and managers in any function who use AI rarely, nervously or not at all, and organisations that want everyone to reach a practical baseline.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Explain in plain terms what AI is good at, what it gets wrong, and why</li>
-          <li>Try it on their own everyday tasks without fear of breaking anything</li>
-          <li>Recognise the risks in their own role: errors, bias, data and confidentiality</li>
-          <li>Question an output before acting on it, and know who to ask when something looks wrong</li>
-          <li>Talk openly about how they use AI, within what their organisation allows</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">Three or four tasks from their own job already done with AI, and a one-page reference for their role.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-      <article class="course-card course-extra reveal">
-        <h3 class="course-title">Finding the Work Worth Handing to AI</h3>
-        <p class="course-promise">Map how work actually gets done, find where AI would genuinely help, and make a case your organisation will approve.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Department heads, operations, HR, finance and project managers, and the process owners who are asked “what are we doing with AI?” and need a credible answer.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Map a real workflow step by step, including the unofficial steps nobody wrote down</li>
-          <li>Spot the tasks where AI saves real time, and the ones where it only adds risk</li>
-          <li>Estimate time saved, cost and risk in figures a decision-maker will trust</li>
-          <li>Run a small, measurable pilot before anyone commits a budget</li>
-          <li>Present the case to leadership, and to the people whose work will change</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">A mapped workflow from their own department, a ranked shortlist of AI opportunities, and a one-page pilot proposal ready to put forward.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-      <article class="course-card course-extra reveal">
-        <h3 class="course-title">AI Champions: Spreading Good Practice Across the Organisation</h3>
-        <p class="course-promise">Turn the colleagues who are good with AI into the people who bring everyone else along.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Employees nominated as AI champions, ambassadors or super-users, and the HR, L&amp;D and digital transformation staff who coordinate them.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Coach colleagues one-to-one and in short sessions, without overwhelming them</li>
-          <li>Demonstrate AI on a colleague&#x27;s own work rather than generic examples</li>
-          <li>Build and maintain shared resources (brief libraries, team setups, guidance) that people actually use</li>
-          <li>Collect the questions and problems that show where adoption is stuck, and report them upward</li>
-          <li>Keep momentum after the launch, when enthusiasm drops</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">A coaching plan for their own area, a starter set of shared resources for their team, and a short session they have designed, delivered and reviewed with feedback.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-      <article class="course-card course-extra reveal" id="writing-in-english-with-ai">
-        <h3 class="course-title">Writing in English With AI: Clear, Credible and Still Yours</h3>
-        <p class="course-promise">Writing in English as your second or third language, with AI as an assistant, and still sounding like yourself.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Professionals who write in English as a second or third language and already use AI in their writing.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Use AI to draft and edit without losing their own voice</li>
-          <li>Spot where AI has changed the meaning, the tone or the facts</li>
-          <li>Brief AI on audience, register and culture, not just grammar</li>
-          <li>Know when a message should be written without AI at all</li>
-          <li>Build a personal style guide that AI can follow</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">Their own emails, reports and proposals rewritten and checked, and a personal style guide to reuse.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
-    </div>
-    <div class="course-more-wrap">
-      <button type="button" class="course-more" aria-expanded="false" data-more="See 4 more AI adoption courses" data-less="Show fewer">See 4 more AI adoption courses</button>
-    </div>
-    <p class="family-note reveal">Also available on request: Talking About AI (explaining AI use to clients and boards) and AI Guidelines People Actually Follow.</p>
-  </div>
-</section>
-
 <!-- DATA STORYTELLING -->
-<section class="course-family is-collapsed" id="data-storytelling" style="border-bottom: none;">
+<section class="course-family is-collapsed" id="data-storytelling">
   <div class="page-wrap">
     <div class="family-head reveal">
-      <h2 class="sec-title">Data storytelling</h2>
+      <h3 class="family-sub">Data storytelling</h3>
       <p class="body-text">For the people who do the analysis and the people who rely on it: turning numbers into recommendations, reports and dashboards that decision-makers understand and act on.</p>
     </div>
     <div class="course-grid">
-      <article class="course-card reveal">
-        <h3 class="course-title">Presenting Analysis to Decision-Makers</h3>
-        <p class="course-promise">Turn findings into a recommendation that busy decision-makers understand, trust and act on.</p>
-        <div class="course-label">Who it's for</div>
-        <p class="course-text">Data analysts, BI and finance specialists, engineers and researchers who present results to managers, clients or boards outside their field.</p>
-        <div class="course-label">Participants leave able to</div>
-        <ul class="course-list">
-          <li>Start from the decision the audience has to make, not from the data they have</li>
-          <li>Turn an analysis into a story: the situation, what changed, what it means, what to do</li>
-          <li>Choose the chart that makes the point, and strip out everything that hides it</li>
-          <li>Explain uncertainty, assumptions and limitations without losing the room&#x27;s confidence</li>
-          <li>Handle challenge from people who don&#x27;t like the answer</li>
-        </ul>
-        <div class="course-label">They take away</div>
-        <p class="course-text">A presentation built from their own analysis, rehearsed with feedback, and a one-page method for turning the next analysis into a recommendation.</p>
-        <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
-          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
-        </div>
-      </article>
       <article class="course-card reveal" id="reading-the-numbers">
         <h3 class="course-title">Reading the Numbers: Data Judgement for Leaders</h3>
         <p class="course-promise">Most data training is for the people who make the charts. This one is for the people who make the decisions.</p>
@@ -1006,11 +777,11 @@
         <div class="course-label">They take away</div>
         <p class="course-text">A question checklist for any analysis that lands on their desk, tested on reports from their own organisation.</p>
         <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
           <a href="contact.html" class="text-link">Course outlines available upon request →</a>
         </div>
       </article>
-      <article class="course-card course-extra reveal">
+      <article class="course-card reveal">
         <h3 class="course-title">Reports and Dashboards That Get Used</h3>
         <p class="course-promise">Written analysis and dashboards that answer the reader&#x27;s question in the first ten seconds.</p>
         <div class="course-label">Who it's for</div>
@@ -1026,7 +797,7 @@
         <div class="course-label">They take away</div>
         <p class="course-text">One of their own reports or dashboards, rebuilt and tested on a real reader, and a set of templates and writing rules for the ones they produce regularly.</p>
         <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
           <a href="contact.html" class="text-link">Course outlines available upon request →</a>
         </div>
       </article>
@@ -1046,17 +817,302 @@
         <div class="course-label">They take away</div>
         <p class="course-text">A one-page analysis brief template, and real requests from their own backlog rewritten with it.</p>
         <div class="course-foot">
-          <p class="course-format">Available in 2, 3 or 5 day formats, depending on skills needs · In-house or online · Delivered in English</p>
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
           <a href="contact.html" class="text-link">Course outlines available upon request →</a>
         </div>
       </article>
     </div>
     <div class="course-more-wrap">
-      <button type="button" class="course-more" aria-expanded="false" data-more="See 2 more data storytelling courses" data-less="Show fewer">See 2 more data storytelling courses</button>
+      <button type="button" class="course-more" aria-expanded="false" data-more="See 1 more data storytelling course" data-less="Show fewer">See 1 more data storytelling course</button>
     </div>
     <p class="family-note reveal">Also available on request: Saying “We&#x27;re Not Sure” (communicating uncertainty and forecasts), Writing With Data (analytical memos and executive summaries) and Analysis With AI.</p>
   </div>
 </section>
+
+<!-- PATH: LEAD -->
+<section class="course-path" id="lead">
+  <div class="page-wrap">
+    <div class="path-head reveal">
+      <p class="path-kicker">Lead · Leadership for technical professionals</p>
+      <h2 class="sec-title">Experts promoted into roles nobody trained them for.</h2>
+      <p class="body-text">For technical experts stepping up to lead a team, and the managers and executives who carry decisions and change to the people around them.</p>
+    </div>
+    <div class="flagship-wrap">
+      <article class="course-card course-flagship reveal" id="from-expert-to-leader">
+        <span class="course-badge">Flagship course</span>
+        <h3 class="course-title">From Expert to Leader: The Communication Side of the First Leadership Role</h3>
+        <p class="course-promise">Promoted for being the best specialist in the room. Now judged on what other people deliver.</p>
+        <div class="course-label">The problem</div>
+        <p class="course-text">Your best specialists get promoted, and nobody teaches them how to lead the people they used to work alongside.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Engineers, IT and data specialists, and other technical experts in their first or second year leading a team.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Explain decisions upward in business terms, not technical ones</li>
+          <li>Delegate with a brief that gets the result they actually wanted</li>
+          <li>Give feedback to former peers without damaging the relationship</li>
+          <li>Say no to stakeholders and keep their trust</li>
+          <li>Stop being the person who answers every question</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">A worked brief, a feedback conversation already rehearsed, and a list of the tasks and decisions they will hand over first.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP AND EXECUTIVE -->
+<section class="course-family is-collapsed" id="leadership">
+  <div class="page-wrap">
+    <div class="family-head reveal">
+      <h3 class="family-sub">More leadership courses</h3>
+      <p class="body-text">For leaders whose influence depends on how they communicate: stepping up from expert to leader, holding a message steady under pressure, leading people through change, leading teams that work in a shared language, and developing the experts who train others.</p>
+    </div>
+    <div class="course-grid">
+      <article class="course-card reveal">
+        <h3 class="course-title">Message Discipline for Executives and Leadership Roles</h3>
+        <p class="course-promise">Lead through your message: keep it clear, credible and consistent when it travels without you.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Executives, directors, heads of department and country managers, and managers stepping into leadership roles whose decisions are passed on by others.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Turn a strategy into one core message their teams can repeat accurately</li>
+          <li>Lead in writing: board papers, steering notes and announcements that settle a decision</li>
+          <li>Keep their credibility as a leader when they can&#x27;t yet say everything</li>
+          <li>Hold their position under challenge, and handle the conversation that only happens once</li>
+          <li>Cascade a message through their leadership team and check that it landed</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">A worked plan and drafts for a live leadership challenge from their own role, and a 90-day plan for how they will communicate as a leader.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+      <article class="course-card reveal" id="leading-in-a-shared-language">
+        <h3 class="course-title">Leading Across Cultures in a Shared Language</h3>
+        <p class="course-promise">Your team shares a language. It doesn&#x27;t share the same rules for feedback, disagreement or decisions. Lead so the whole team understands and contributes, not just the native speakers.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Managers and team leaders running multicultural teams in English, whether it&#x27;s their first language or their second or third. Built for mixed-nationality teams in Europe, Gulf organisations with expat workforces, and EU and international bodies.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Spot the idioms, humour and shortcuts that lose half the room</li>
+          <li>Run meetings where everyone understands and contributes, and check understanding without patronising anyone</li>
+          <li>Tell a language problem from a cultural difference or a real disagreement, and respond to each</li>
+          <li>Give feedback, make decisions and set expectations that a mixed team acts on</li>
+          <li>Lead with authority in English, whether it&#x27;s their first language or their third</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">Their own emails and briefings, rewritten to survive translation tools, tired readers and different cultural expectations, plus a personal playbook for leading their team&#x27;s mix of cultures through meetings, feedback and decisions.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+      <article class="course-card course-extra reveal" id="carrying-decisions">
+        <h3 class="course-title">Carrying Decisions You Didn&#x27;t Make: Leading Change from the Middle</h3>
+        <p class="course-promise">The decision came from above. The questions come to you.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Middle managers explaining restructures, new systems, new ways of working or policy changes to their teams.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Explain a decision they didn&#x27;t make, including where they&#x27;d have chosen differently, without undermining it</li>
+          <li>Answer “why” and “what happens to me” without spin or overpromising</li>
+          <li>Hold the line on a decision while taking objections seriously</li>
+          <li>Carry the team&#x27;s real concerns back up in a form leadership will act on</li>
+          <li>Spot change fatigue early and adjust the message</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">A change briefing for a real decision in their organisation, tested against their team&#x27;s likeliest questions.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+      <article class="course-card course-extra reveal" id="train-the-trainer">
+        <h3 class="course-title">Internal Experts: Training the Trainer</h3>
+        <p class="course-promise">Give your internal experts the training skills that make people follow their lead.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Engineers, specialists and senior staff who lead and develop others, and anyone stepping into an internal trainer or team-lead role.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Design sessions around what their people need to be able to do afterwards</li>
+          <li>Run activities that get colleagues practising instead of listening</li>
+          <li>Lead a room with confidence, including a difficult one</li>
+          <li>Check what people have learned, before and after the session</li>
+          <li>Tell the training advice that holds up from the popular myths that don&#x27;t</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">A session of their own, designed, delivered and reviewed with feedback, a full participant manual, and a set of activities they can reuse with their teams.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+    </div>
+    <div class="course-more-wrap">
+      <button type="button" class="course-more" aria-expanded="false" data-more="See 2 more leadership courses" data-less="Show fewer">See 2 more leadership courses</button>
+    </div>
+    <p class="family-note reveal">Also available on request: Hearing Bad News Early (getting the truth up the line), Clear Under Pressure (briefings and handovers for operations teams) and Leading Abroad (for leaders taking over a team in a new country).</p>
+  </div>
+</section>
+
+<!-- PATH: ADOPT -->
+<section class="course-path" id="adopt">
+  <div class="page-wrap">
+    <div class="path-head reveal">
+      <p class="path-kicker">Adopt · Practical AI adoption</p>
+      <h2 class="sec-title">AI tools, but not yet the habits.</h2>
+      <p class="body-text">For organisations whose people have AI tools but haven&#x27;t changed how they work. Every course is tool-nonspecific and built around participants&#x27; real tasks.</p>
+    </div>
+    <div class="flagship-wrap">
+      <article class="course-card course-flagship reveal" id="briefing-ai-well">
+        <span class="course-badge">Flagship course</span>
+        <h3 class="course-title">Briefing AI Well: Judgement, Delegation and Quality Control</h3>
+        <p class="course-promise">Hand work to AI the way you&#x27;d hand it to a capable new colleague: clearly, selectively, and with your name still on the result.</p>
+        <div class="course-label">The problem</div>
+        <p class="course-text">People use AI every day, and still redo much of what it produces.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Managers, specialists and professionals in any function who already use AI tools and want consistently better results from them, with less rework and less risk.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Decide which tasks to hand to AI, which to share with it, and which to keep</li>
+          <li>Write a brief that gives AI the context, constraints and standard a good colleague would need</li>
+          <li>Check AI output for errors, invented facts and confident nonsense before anyone else sees it</li>
+          <li>Protect confidential and personal data in everyday AI use</li>
+          <li>Say honestly how AI contributed to their work, to managers, clients and colleagues</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">A personal library of tested briefs for the tasks they do most, a checklist for reviewing AI output, and their own working setup, built and tried on their real work during the course.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- AI ADOPTION -->
+<section class="course-family is-collapsed" id="ai-adoption" style="border-bottom: none;">
+  <div class="page-wrap">
+    <div class="family-head reveal">
+      <h3 class="family-sub">More AI adoption courses</h3>
+      <p class="body-text">For organisations that have the tools but not yet the habits. These courses cover practical AI literacy for every role, briefing AI well and checking what it produces, finding the work worth handing over, writing in English with AI, building the internal champions who spread good practice, and leading teams through the change. They are tool-nonspecific and built around participants&#x27; real tasks.</p>
+    </div>
+    <div class="course-grid">
+      <article class="course-card reveal">
+        <h3 class="course-title">Leading Teams That Hand Work to AI</h3>
+        <p class="course-promise">Lead people through the change: what they fear, what changes in their jobs, and who answers for the result.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Managers, team leads, directors and HR business partners responsible for teams where AI is changing how the work gets done.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Explain the change to their team honestly, including the parts that are uncertain</li>
+          <li>Hear and answer the fears behind resistance, and handle quiet refusal</li>
+          <li>Set team standards for when AI is used, how output is checked, and who signs off</li>
+          <li>Clarify how roles and goals change around what people now contribute</li>
+          <li>Tell genuine adoption from people going through the motions</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">A communication plan for introducing or expanding AI in their own team, a draft of the team&#x27;s working standards, and a check-in routine for the months after the change.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+      <article class="course-card reveal" id="from-wary-to-able">
+        <h3 class="course-title">From Wary to Able: Practical AI Literacy for Every Role</h3>
+        <p class="course-promise">Most people aren&#x27;t against AI. They&#x27;re unsure, and nobody has shown them how it fits their own job.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Staff and managers in any function who use AI rarely, nervously or not at all, and organisations that want everyone to reach a practical baseline.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Explain in plain terms what AI is good at, what it gets wrong, and why</li>
+          <li>Try it on their own everyday tasks without fear of breaking anything</li>
+          <li>Recognise the risks in their own role: errors, bias, data and confidentiality</li>
+          <li>Question an output before acting on it, and know who to ask when something looks wrong</li>
+          <li>Talk openly about how they use AI, within what their organisation allows</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">Three or four tasks from their own job already done with AI, and a one-page reference for their role.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+      <article class="course-card course-extra reveal">
+        <h3 class="course-title">Finding the Work Worth Handing to AI</h3>
+        <p class="course-promise">Map how work actually gets done, find where AI would genuinely help, and make a case your organisation will approve.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Department heads, operations, HR, finance and project managers, and the process owners who are asked “what are we doing with AI?” and need a credible answer.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Map a real workflow step by step, including the unofficial steps nobody wrote down</li>
+          <li>Spot the tasks where AI saves real time, and the ones where it only adds risk</li>
+          <li>Estimate time saved, cost and risk in figures a decision-maker will trust</li>
+          <li>Run a small, measurable pilot before anyone commits a budget</li>
+          <li>Present the case to leadership, and to the people whose work will change</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">A mapped workflow from their own department, a ranked shortlist of AI opportunities, and a one-page pilot proposal ready to put forward.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+      <article class="course-card course-extra reveal">
+        <h3 class="course-title">AI Champions: Spreading Good Practice Across the Organisation</h3>
+        <p class="course-promise">Turn the colleagues who are good with AI into the people who bring everyone else along.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Employees nominated as AI champions, ambassadors or super-users, and the HR, L&amp;D and digital transformation staff who coordinate them.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Coach colleagues one-to-one and in short sessions, without overwhelming them</li>
+          <li>Demonstrate AI on a colleague&#x27;s own work rather than generic examples</li>
+          <li>Build and maintain shared resources (brief libraries, team setups, guidance) that people actually use</li>
+          <li>Collect the questions and problems that show where adoption is stuck, and report them upward</li>
+          <li>Keep momentum after the launch, when enthusiasm drops</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">A coaching plan for their own area, a starter set of shared resources for their team, and a short session they have designed, delivered and reviewed with feedback.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+      <article class="course-card course-extra reveal" id="writing-in-english-with-ai">
+        <h3 class="course-title">Writing in English With AI: Clear, Credible and Still Yours</h3>
+        <p class="course-promise">Writing in English as your second or third language, with AI as an assistant, and still sounding like yourself.</p>
+        <div class="course-label">Who it's for</div>
+        <p class="course-text">Professionals who write in English as a second or third language and already use AI in their writing.</p>
+        <div class="course-label">Participants leave able to</div>
+        <ul class="course-list">
+          <li>Use AI to draft and edit without losing their own voice</li>
+          <li>Spot where AI has changed the meaning, the tone or the facts</li>
+          <li>Brief AI on audience, register and culture, not just grammar</li>
+          <li>Know when a message should be written without AI at all</li>
+          <li>Build a personal style guide that AI can follow</li>
+        </ul>
+        <div class="course-label">They take away</div>
+        <p class="course-text">Their own emails, reports and proposals rewritten and checked, and a personal style guide to reuse.</p>
+        <div class="course-foot">
+          <p class="course-format">Available as a half-day online seminar or a 1, 2 or 3-day workshop · In-house or online · Delivered in English</p>
+          <a href="contact.html" class="text-link">Course outlines available upon request →</a>
+        </div>
+      </article>
+    </div>
+    <div class="course-more-wrap">
+      <button type="button" class="course-more" aria-expanded="false" data-more="See 3 more AI adoption courses" data-less="Show fewer">See 3 more AI adoption courses</button>
+    </div>
+    <p class="family-note reveal">Also available on request: Talking About AI (explaining AI use to clients and boards) and AI Guidelines People Actually Follow.</p>
+  </div>
+</section>
+
 
 <!-- CLOSING CTA BAND -->
 <div class="closing-band">

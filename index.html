@@ -697,6 +697,18 @@
   .h-row.is-soon h3, .h-row.is-soon p { color: var(--ink-muted); }
   .h-soon { font-size: 0.8rem; font-weight: 500; color: var(--teal); background: var(--teal-lt); border-radius: 3px; padding: 0.2rem 0.55rem; white-space: nowrap; }
   .h-format { margin-top: 1.5rem; font-size: 0.95rem; color: var(--ink-muted); }
+  .h-path-sub { display: block; margin-top: 0.35rem; font-family: var(--mono); font-size: 0.68rem; font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); }
+  .h-flagship { display: block; margin-top: 0.5rem; font-size: 0.92rem; color: var(--ink-muted); }
+  .h-flagship em { font-style: normal; font-weight: 500; color: var(--teal); }
+  .h-ways { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; margin-top: 3rem; border-top: 1.5px solid var(--ink); }
+  .h-ways > div { padding: 1.6rem 2rem 1.6rem 0; border-bottom: 1px solid var(--border-mid); }
+  .h-ways > div:nth-child(even) { padding: 1.6rem 0 1.6rem 2rem; border-left: 1px solid var(--border-mid); }
+  .h-ways h3 { font-family: var(--serif); font-weight: 600; font-size: 1.2rem; color: var(--ink); margin-bottom: 0.4rem; }
+  .h-ways p { font-size: 1rem; line-height: 1.65; color: #3f3b35; }
+  @media (max-width: 960px) {
+    .h-ways { grid-template-columns: 1fr; }
+    .h-ways > div, .h-ways > div:nth-child(even) { padding: 1.4rem 0; border-left: none; }
+  }
 
   .h-steps { list-style: none; counter-reset: step; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-top: 3rem; }
   .h-steps li { counter-increment: step; }
@@ -746,17 +758,16 @@
     <li><a href="index.html">Home</a></li>
     <li class="nav-dd"><a href="courses.html">Courses</a>
     <ul class="nav-dd-menu">
-      <li><a href="courses.html#communication">Communication</a></li>
-      <li><a href="courses.html#leadership">Leadership and executive</a></li>
-      <li><a href="courses.html#ai-adoption">AI adoption</a></li>
-      <li><a href="courses.html#data-storytelling">Data storytelling</a></li>
+      <li><a href="courses.html#explain">Explain: communication and data</a></li>
+      <li><a href="courses.html#lead">Lead: leadership</a></li>
+      <li><a href="courses.html#adopt">Adopt: AI adoption</a></li>
     </ul>
     </li>
     <li><a href="about.html">About</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
     <li><a href="faq.html">FAQ</a></li>
     <li><a href="contact.html">Contact</a></li>
-    <li><a href="es/index.html" class="nav-lang">ES</a></li>
+    <!-- ES hidden until the Spanish pages are rewritten: <li><a href="es/index.html" class="nav-lang">ES</a></li> -->
   </ul>
 </nav>
 
@@ -767,11 +778,11 @@
  <div class="h-wrap h-hero-inner">
   <div class="h-hero-text">
     <h1 id="hero-title">When the work is technical, the explanation is the job.</h1>
-    <p class="h-hero-sub">Practical communication training for engineers, IT and data professionals, and the managers who rely on them.</p>
+    <p class="h-hero-sub">Training and advice for engineers, IT and data professionals, and the managers who rely on them.</p>
     <p class="h-hero-sub">Built around the presentations, reports and conversations you already have, so you get decisions, approvals and budgets from people outside your field.</p>
     <div class="h-actions">
-      <a href="courses.html" class="h-btn h-btn-primary">See the courses</a>
-      <a href="contact.html" class="h-btn h-btn-secondary">Talk to me about your team</a>
+      <a href="contact.html" class="h-btn h-btn-primary">Discuss a communication problem</a>
+      <a href="courses.html" class="h-btn h-btn-secondary">See the courses</a>
     </div>
     <p class="h-hero-note">In-house or online, in English. Based in Valencia, Spain.</p>
   </div>
@@ -800,41 +811,48 @@
     <div>
       <ul class="h-cases">
         <li><strong>The analysis is right.</strong>The steering committee still asks to see it again next month.</li>
-        <li><strong>The proposal is thorough.</strong>The client signs with someone who made it simpler.</li>
-        <li><strong>The engineer knows the fix.</strong>The meeting ends without a decision.</li>
+        <li><strong>Your best engineer was promoted to manager.</strong>Nobody taught them how to lead the people they used to sit next to.</li>
+        <li><strong>The team has AI tools.</strong>The work looks the same as it did a year ago.</li>
       </ul>
-      <p class="h-problem-close">None of that is a knowledge problem. It's a communication problem, and it can be trained.</p>
+      <p class="h-problem-close">None of these is a knowledge problem. They're problems of communication, leadership and habit, and all three can be trained.</p>
     </div>
   </div>
 </section>
 
-<!-- WHAT I TRAIN -->
+<!-- THREE WAYS I HELP -->
 <section class="h-section">
   <div class="h-wrap">
-    <h2>What I train</h2>
+    <h2>Three ways I help</h2>
     <div class="h-rows">
       <div class="h-row">
-        <h3>Communication</h3>
-        <p>Presenting for decisions, persuasion and difficult conversations, client and stakeholder communication, and crisis communication.</p>
-        <a href="courses.html#communication">Communication courses</a>
+        <h3>Explain<span class="h-path-sub">Technical communication and data storytelling</span></h3>
+        <p>For specialists whose good work doesn't turn into decisions.<span class="h-flagship">Flagship course: <em>From Analysis to Action</em></span></p>
+        <a href="courses.html#explain">Explain courses</a>
       </div>
       <div class="h-row">
-        <h3>Leadership and executive</h3>
-        <p>Message discipline for executives and leaders, and turning internal experts into leaders who can teach.</p>
-        <a href="courses.html#leadership">Leadership courses</a>
+        <h3>Lead<span class="h-path-sub">Leadership for technical professionals</span></h3>
+        <p>For experts moving into management, and the leaders who carry decisions to their teams.<span class="h-flagship">Flagship course: <em>From Expert to Leader</em></span></p>
+        <a href="courses.html#lead">Lead courses</a>
       </div>
       <div class="h-row">
-        <h3>AI adoption</h3>
-        <p>Briefing AI well, finding the work worth handing to AI, building the internal champions who spread good practice, and leading teams that hand work to AI.</p>
-        <a href="courses.html#ai-adoption">AI adoption courses</a>
-      </div>
-      <div class="h-row">
-        <h3>Data storytelling</h3>
-        <p>Presenting analysis, and writing reports and dashboards that decision-makers understand and act on.</p>
-        <a href="courses.html#data-storytelling">Data storytelling courses</a>
+        <h3>Adopt<span class="h-path-sub">Practical AI adoption</span></h3>
+        <p>For teams that have AI tools but haven't changed how they work.<span class="h-flagship">Flagship course: <em>Briefing AI Well</em></span></p>
+        <a href="courses.html#adopt">Adopt courses</a>
       </div>
     </div>
-    <p class="h-format">Every course runs in a 2, 3 or 5 day format, in-house or online, for groups of up to 12.</p>
+  </div>
+</section>
+
+<!-- WAYS TO WORK TOGETHER -->
+<section class="h-section">
+  <div class="h-wrap">
+    <h2>Ways to work together</h2>
+    <div class="h-ways">
+      <div><h3>60-minute online session</h3><p>One problem, your team, and a chance to see how I work before committing to more.</p></div>
+      <div><h3>Technical Communication Audit</h3><p>I review a sample of your team's reports, presentations and meetings and give you a prioritised list of what to fix and how.</p></div>
+      <div><h3>Seminars and workshops</h3><p>A half-day online seminar, or a 1, 2 or 3-day workshop, depending on how deep you need to go. In-house or online, for groups of up to 12, built around your team's real work.</p></div>
+      <div><h3>Ongoing advice</h3><p>Follow-up support while the team puts the plan into practice.</p></div>
+    </div>
   </div>
 </section>
 
@@ -868,7 +886,7 @@
   <div class="h-wrap">
     <div>
       <h2>Tell me about your team.</h2>
-      <p>A short email is enough: who they are, what they present or write, and where it isn't working. I'll reply with an honest view and a suggested course.</p>
+      <p>A short email is enough: who they are, what they present or write, and where it isn't working. I'll reply with an honest view and a suggested next step.</p>
     </div>
     <a href="contact.html" class="h-btn h-btn-primary">Get in touch</a>
   </div>
