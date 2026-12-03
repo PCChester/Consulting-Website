@@ -16,11 +16,12 @@ or online.
 | `recent-work.html` | Training delivered, plus a short list of technical projects |
 | `faq.html` | Common questions |
 | `contact.html` | Email and LinkedIn |
-| `blog.html` | Articles |
 | `privacy.html` | Privacy and terms |
 | `es/` | Spanish pages (being rewritten) |
 
 `/projects.html` redirects to `/recent-work.html` (see `netlify.toml`).
+
+The blog was taken offline on 3 Dec 2026. The old articles are kept in `_archive/blog/` for reference (not served: redirected in `netlify.toml`). It will return as Insights with new articles.
 
 ## Design
 
@@ -31,7 +32,6 @@ or online.
 ## Hosting
 
 - Netlify, auto-deploys from `main`
-- Comments on blog articles via Giscus (GitHub Discussions)
 - Analytics: Google Analytics 4
 
 ## Running locally

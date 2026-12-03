@@ -12,3 +12,106 @@
   to = "/recent-work.html"
   status = 301
   force = true
+
+# Blog taken offline 3 Dec 2026 (returns later as Insights)
+[[redirects]]
+  from = "/blog"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-ai-denial-syndrome"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-ai-denial-syndrome.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-ai-project-partner"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-ai-project-partner.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-ai-rollouts"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-ai-rollouts.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-founders-mistake"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-founders-mistake.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-prompt-literacy"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-prompt-literacy.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-workflow-audit"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-workflow-audit.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/blog.html"
+  to = "/es/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/blog"
+  to = "/es/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/_archive/*"
+  to = "/"
+  status = 301
+  force = true
