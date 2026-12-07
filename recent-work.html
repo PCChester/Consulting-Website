@@ -456,6 +456,28 @@
   @media (max-width: 760px) {
     .work-item { grid-template-columns: 1fr; }
   }
+  .case-card { max-width: 760px; }
+  .case-meta {
+    font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.04em;
+    color: var(--ink-faint); margin: 0.45rem 0 0.4rem; line-height: 1.6;
+  }
+  .case-result { display: flex; gap: 1.25rem; align-items: center; margin-top: 0.4rem; }
+  .case-stat {
+    font-family: var(--serif); font-size: 2.4rem; font-weight: 600; line-height: 1;
+    color: var(--accent); letter-spacing: -0.03em; flex-shrink: 0;
+  }
+  .case-stat span { font-size: 1.2rem; color: var(--ink-faint); }
+  .case-quote {
+    border-left: 2px solid var(--accent); padding: 0.2rem 0 0.2rem 1.1rem; margin: 1.1rem 0 0;
+    font-family: var(--serif); font-style: italic; font-size: 1.02rem; color: var(--ink); line-height: 1.55;
+  }
+  .case-quote cite {
+    display: block; font-family: var(--sans); font-style: normal; font-size: 0.78rem;
+    color: var(--ink-faint); margin-top: 0.25rem;
+  }
+  .project-grid { margin-bottom: 3rem; }
+  .also-head { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; color: var(--ink); margin-bottom: 1rem; }
+  @media (max-width: 560px) { .case-result { flex-direction: column; align-items: flex-start; gap: 0.5rem; } }
 
   /* ── RESPONSIVE ── */
   @media (max-width: 840px) {
@@ -564,19 +586,35 @@
     <div class="family-head reveal">
       <h2 class="sec-title">Training delivered</h2>
     </div>
-    <article class="course-card course-wide reveal">
+    <article class="course-card case-card reveal">
       <h3 class="course-title">Train the Trainer, Dubai</h3>
-      <p class="course-promise">A five-day programme for internal trainers, designed from scratch and delivered twice, in July and September 2026.</p>
-      <p class="course-text">Built for two kinds of trainer in the same room. Experienced trainers came to reach the next level: sharper training strategies and techniques, stronger personal delivery, and sessions that lead to higher retention and better business and safety results. New trainers came to build a solid foundation in training, public speaking and the leadership skills needed to manage a team.</p>
+      <p class="case-meta">Five days · Delivered twice: 6–10 July and 28 September–2 October 2026 · Small groups of three</p>
+
+      <div class="course-label">The brief</div>
+      <p class="course-text">A programme for internal trainers, designed from scratch for two kinds of trainer in the same room. Experienced trainers came to sharpen their strategies and techniques, strengthen their delivery and run sessions that lead to better retention and better business and safety results. New trainers came to build a foundation in training, public speaking and leading a group.</p>
+
       <div class="course-label">What was built</div>
       <ul class="course-list">
-        <li>A 102-page participant manual, with verified academic references throughout</li>
-        <li>A 199-slide deck covering all five days</li>
+        <li>102-page participant manual with verified academic references</li>
+        <li>199-slide deck covering all five days</li>
         <li>Trainer notes for every session</li>
         <li>Practical activities on learning design, delivery and managing a room</li>
       </ul>
-      <div class="course-label">What made it different</div>
-      <p class="course-text">Interactive, real-world practice from the first morning. Each participant worked on the doubts and weak spots in their own training, then delivered a session of their own and got individual feedback on it. Experienced and new trainers worked side by side: newcomers saw how seasoned trainers handle a room, and experienced trainers had to explain their own methods clearly enough for someone new to use. No one left until they had made real progress and could use the new skills and techniques with genuine confidence. Every participant went back to work equipped to run their next workshops to the highest standard.</p>
+
+      <div class="course-label">How it ran</div>
+      <p class="course-text">Interactive practice from the first morning. Each participant worked on the weak spots in their own training, then delivered a session of their own and got individual feedback on it. Experienced and new trainers worked side by side: newcomers saw how seasoned trainers handle a room, and experienced trainers had to explain their methods clearly enough for someone new to use them.</p>
+
+      <div class="course-label">What I adjusted</div>
+      <p class="course-text">In September, the group were senior managers. One, with a long career presenting to audiences, found the role-plays hard to follow at first: running an interactive session was new to him. After day 1 feedback, I changed how I set up each role-play, making the objective and every role explicit for the whole group before starting.</p>
+
+      <div class="course-label">What participants said</div>
+      <div class="case-result">
+        <div class="case-stat">174<span>/177</span></div>
+        <p class="course-text">Across ten daily and final-day feedback forms, 174 of 177 ratings of the trainer and content were Excellent or Very Satisfactory. In July, every rating was Excellent.</p>
+      </div>
+      <blockquote class="case-quote">“Best training I ever had.”<cite>Participant, July 2026</cite></blockquote>
+      <blockquote class="case-quote">“Daily refresher of the previous days makes a big difference.”<cite>Participant, September 2026</cite></blockquote>
+
       <div class="course-foot">
         <a href="courses.html#train-the-trainer" class="text-link">The course: Internal Experts: Training the Trainer →</a>
       </div>
@@ -591,21 +629,47 @@
       <h2 class="sec-title">Technical projects</h2>
       <p class="body-text">Projects I&#x27;ve built in Python, SQL, R and Tableau, and with the Claude API. They keep my data and AI skills hands-on, which is what the data storytelling and AI adoption courses draw on.</p>
     </div>
+
+    <div class="course-grid project-grid">
+      <article class="course-card reveal">
+        <h3 class="course-title">Sales Performance Analyzer</h3>
+        <p class="case-meta">Python · Pandas · Claude API</p>
+        <div class="course-label">The problem</div>
+        <p class="course-text">A sales manager ends the week with a CSV export and a meeting to prepare for. The analysis that should take an afternoon gets squeezed into twenty minutes of gut feel.</p>
+        <div class="course-label">What I built</div>
+        <p class="course-text">A pipeline that loads the export, works out revenue by category, region and month in Pandas, and passes a structured summary to Claude, which returns a plain-English executive report: headline figures, trends, flagged anomalies and three recommendations. Built and tested on a sample dataset.</p>
+        <div class="course-label">Why it matters</div>
+        <p class="course-text">It is the same job the data storytelling courses teach: turning numbers into something a decision-maker can act on.</p>
+        <div class="course-label">What I learned</div>
+        <p class="course-text">Let the code do the arithmetic and the model do the explaining. The report is only as reliable as the figures it is given.</p>
+        <div class="course-foot">
+          <a href="https://github.com/PCChester/sales-performance-analyzer" class="text-link" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+      </article>
+
+      <article class="course-card reveal">
+        <h3 class="course-title">Lead Scout</h3>
+        <p class="case-meta">Python · Flask · Claude API · Tavily · Hunter.io · SQLite</p>
+        <div class="course-label">The problem</div>
+        <p class="course-text">Finding companies that are actually adopting AI, not just writing about it, meant hours of searching, reading, qualifying and hunting for a contact.</p>
+        <div class="course-label">What I built</div>
+        <p class="course-text">A browser-based pipeline for my own prospecting. Pick an industry and region, and it searches for companies, has Claude read and score each website, looks for a public contact and drafts a first email in the company&#x27;s language. Results stream in live, and qualified leads go into a simple CRM board that runs on my own machine.</p>
+        <div class="course-label">Why it matters</div>
+        <p class="course-text">It is practical AI adoption on a real workflow: the model handles the reading and drafting, and a person checks every contact and sends every email.</p>
+        <div class="course-label">What I learned</div>
+        <p class="course-text">Keep fixed business rules, such as company size limits, in code rather than in the prompt. The model is good at judgement; rules belong where they can&#x27;t drift.</p>
+        <div class="course-foot">
+          <a href="https://github.com/PCChester/Lead-Scout" class="text-link" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="also-head reveal">Also on GitHub</h3>
     <ul class="work-list">
-      <li class="work-item reveal">
-        <div class="work-name">Lead Scout</div>
-        <p class="work-text">An AI pipeline that finds companies in a chosen industry and region, scores them, finds a contact and drafts a first email, with results streaming in live.<span class="work-tools">Python · Flask · Claude API · Hunter.io</span></p>
-        <a href="https://github.com/PCChester/Lead-Scout" class="text-link" target="_blank" rel="noopener">GitHub →</a>
-      </li>
       <li class="work-item reveal">
         <div class="work-name">Bellabeat Case Study</div>
         <p class="work-text">An analysis of fitness-tracker data in which the data contradicted the starting hypothesis, and that became the finding. Google Data Analytics capstone.<span class="work-tools">R · SQL (BigQuery) · Tableau</span></p>
         <a href="https://github.com/PCChester/Bellabeat-Case-Study" class="text-link" target="_blank" rel="noopener">GitHub →</a>
-      </li>
-      <li class="work-item reveal">
-        <div class="work-name">Sales Performance Analyzer</div>
-        <p class="work-text">Turns a weekly sales export into a plain-English executive report with trends, anomalies and three recommendations.<span class="work-tools">Python · Pandas · Claude API</span></p>
-        <a href="https://github.com/PCChester/sales-performance-analyzer" class="text-link" target="_blank" rel="noopener">GitHub →</a>
       </li>
       <li class="work-item reveal">
         <div class="work-name">Developer Portfolio Scanner</div>
