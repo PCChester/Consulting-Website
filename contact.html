@@ -350,6 +350,44 @@
     nav.nav-open .nav-links .nav-lang { display: inline-block; margin-top: 0.9rem; }
   }
   @media (min-width: 841px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
+
+  /* ── ENTRY POINTS ── */
+  .entry-jump { list-style: none; display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+  .entry-jump a {
+    display: inline-block; font-size: 0.85rem; text-decoration: none; color: var(--ink-muted);
+    border: 1px solid var(--border-mid); border-radius: 3px; padding: 0.4rem 0.75rem;
+    transition: border-color 0.18s, color 0.18s;
+  }
+  .entry-jump a:hover { border-color: var(--accent); color: var(--accent); }
+  .entry-wrap { border-bottom: 1px solid var(--border); }
+  .entry-inner {
+    max-width: var(--page-max); margin: 0 auto; padding: 4.5rem var(--page-pad);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem;
+  }
+  .entry {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+    padding: 2rem 1.75rem; display: flex; flex-direction: column; scroll-margin-top: 80px;
+  }
+  .entry:target { border-color: var(--accent); }
+  .entry-kicker {
+    font-family: var(--mono); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.13em;
+    color: var(--accent); margin-bottom: 0.6rem;
+  }
+  .entry-title {
+    font-family: var(--serif); font-size: 1.35rem; font-weight: 600; letter-spacing: -0.015em;
+    line-height: 1.3; color: var(--ink); margin-bottom: 0.9rem;
+  }
+  .entry .contact-include { margin-bottom: 1.75rem; }
+  .entry-btn {
+    margin-top: auto; align-self: flex-start;
+    background: var(--accent); color: #fff; text-decoration: none;
+    padding: 0.75rem 1.4rem; border-radius: 4px; font-size: 0.9rem; font-weight: 500;
+    transition: background 0.18s;
+  }
+  .entry-btn:hover { background: var(--accent-dk); }
+  .entry-note { font-size: 0.82rem; color: var(--ink-faint); font-weight: 300; margin-top: 1rem; }
+  .entry-note .text-link { color: var(--accent); text-decoration: none; font-weight: 500; }
+  @media (max-width: 840px) { .entry-inner { grid-template-columns: 1fr; padding: 3rem var(--page-pad); } }
 </style>
 </head>
 <body>
@@ -386,21 +424,18 @@
       <p class="contact-sub">
         No contact form, no automated response. Just a real email to a real person who will read it and reply.
       </p>
-      <p class="contact-sub" style="margin-top: 1rem;">What to include:</p>
-      <ul class="contact-include">
-        <li>Who the training is for</li>
-        <li>Roughly how many people</li>
-        <li>What they need to do better</li>
-        <li>When you'd like it to happen</li>
+      <ul class="entry-jump">
+        <li><a href="#organisations">For organisations →</a></li>
+        <li><a href="#providers">For training providers →</a></li>
       </ul>
-      <div class="availability">Available · EU &amp; US time zones</div>
+      <div class="availability">Available · Europe and the Gulf</div>
     </div>
 
     <!-- Right: cards -->
     <div class="contact-cards reveal">
 
       <!-- Email -->
-      <a class="contact-card" href="mailto:chriscteacher@gmail.com">
+      <a class="contact-card" href="mailto:chris@chrischesterconsulting.com">
         <div class="card-icon icon-email">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="4" width="20" height="16" rx="2"/>
@@ -409,7 +444,7 @@
         </div>
         <div class="card-content">
           <div class="card-label">Email</div>
-          <div class="card-value">chriscteacher@gmail.com</div>
+          <div class="card-value">chris@chrischesterconsulting.com</div>
           <div class="card-hint">Always replies within a day</div>
         </div>
         <div class="card-arrow">→</div>
@@ -438,6 +473,40 @@
     </div>
   </div>
 </div>
+
+<!-- ENTRY POINTS -->
+<section class="entry-wrap">
+  <div class="entry-inner">
+
+    <div class="entry reveal" id="organisations">
+      <p class="entry-kicker">Organisations</p>
+      <h2 class="entry-title">Training or advice for your team</h2>
+      <p class="contact-sub">A short email is enough. It helps to include:</p>
+      <ul class="contact-include">
+        <li>Who the training is for</li>
+        <li>Roughly how many people</li>
+        <li>What they need to do better</li>
+        <li>When you'd like it to happen</li>
+      </ul>
+      <a class="entry-btn" href="mailto:chris@chrischesterconsulting.com?subject=Training%20enquiry">Email about your team →</a>
+      <p class="entry-note">Or start with the <a href="advisory.html" class="text-link">free 60-minute online session</a>.</p>
+    </div>
+
+    <div class="entry reveal" id="providers">
+      <p class="entry-kicker">Training providers</p>
+      <h2 class="entry-title">Associate delivery and course development</h2>
+      <p class="contact-sub">For training centres and academies. It helps to include:</p>
+      <ul class="contact-include">
+        <li>The course or subject area</li>
+        <li>Format, location and likely dates</li>
+        <li>Whether you need a trainer profile, sample outline or references</li>
+      </ul>
+      <a class="entry-btn" href="mailto:chris@chrischesterconsulting.com?subject=Training%20provider%20enquiry">Email as a training provider →</a>
+      <p class="entry-note">How I work with providers: <a href="training-providers.html" class="text-link">Training providers →</a></p>
+    </div>
+
+  </div>
+</section>
 
 <!-- FOOTER -->
 <footer>

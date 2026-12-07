@@ -53,5 +53,5 @@ Giscus comments only load on the live site.
 
 ## Contact
 
-[chriscteacher@gmail.com](mailto:chriscteacher@gmail.com) ·
+[chris@chrischesterconsulting.com](mailto:chris@chrischesterconsulting.com) ·
 [LinkedIn](https://www.linkedin.com/in/peter-christopher-chester-8b262353/)
