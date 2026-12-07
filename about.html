@@ -444,6 +444,16 @@
     nav.nav-open .nav-links .nav-lang { display: inline-block; margin-top: 0.9rem; }
   }
   @media (min-width: 841px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
+  .cred-list { list-style: none; display: flex; flex-direction: column; border-top: 1px solid var(--border); }
+  .cred-list li {
+    font-size: 0.95rem; color: var(--ink-muted); font-weight: 300; line-height: 1.75;
+    padding: 1rem 0; border-bottom: 1px solid var(--border);
+  }
+  .cred-list strong { font-weight: 500; color: var(--ink); }
+  .cred-list .text-link { font-size: 0.88rem; white-space: nowrap; }
+  .path-card { text-decoration: none; display: flex; flex-direction: column; transition: background 0.18s; }
+  .path-card:hover { background: var(--paper-warm); }
+  .path-flagship { margin-top: auto; padding-top: 0.9rem; font-size: 0.8rem; font-weight: 500; color: var(--accent); }
 </style>
 </head>
 <body>
@@ -477,7 +487,7 @@
     <div>
       <h1 class="about-h1">I've spent thirty years on one problem: helping people be understood when it matters.</h1>
       <p class="about-lead">
-        Austria in 1995, two years in New York, nine in Germany, four years teaching people to breathe underwater across five continents, and Valencia since 2013. The subject has changed — English, then corporate communication, then leadership, and now AI adoption. The underlying work hasn't moved an inch.
+        Austria in 1995, two years in New York, nine in Germany, four years as a diving instructor, and Valencia since 2013. The subject has changed — English, then corporate communication, then leadership, and now AI adoption. The underlying work hasn't moved an inch.
       </p>
     </div>
 
@@ -517,7 +527,7 @@
           <div class="tl-item">
             <div class="tl-year">2009 – 2013</div>
             <div class="tl-place">The World</div>
-            <div class="tl-desc">Became a SCUBA instructor and spent four years teaching people to breathe underwater — across 36 countries on five continents. Same skill, different medium: calm someone's fear, build their confidence, set them free.</div>
+            <div class="tl-desc">Four years as a SCUBA instructor, travelling widely. Same skill, different setting: calm the nerves, build the confidence.</div>
           </div>
           <div class="tl-item highlight">
             <div class="tl-year">2013 – Present</div>
@@ -525,25 +535,28 @@
             <div class="tl-desc">Returned to corporate communication and leadership training, and built a catalogue of programmes for executives and cross-cultural teams. Added AI adoption training as the tools arrived and the same pattern reappeared: capable people, no one teaching them how to use what they'd been handed.</div>
           </div>
         </div>
+      </div>
 
-        <div class="stat-cards">
-          <div class="stat-card">
-            <div class="stat-num">30<em>+</em></div>
-            <div class="stat-lbl">years teaching</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">9</div>
-            <div class="stat-lbl">countries lived in</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">36</div>
-            <div class="stat-lbl">countries visited</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">100<em>s</em></div>
-            <div class="stat-lbl">of students</div>
-          </div>
-        </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section class="about-section" id="credentials">
+  <div class="page-wrap">
+    <div class="about-section-inner reveal">
+
+      <div class="section-label-col">
+        <h2 class="sec-title">Credentials</h2>
+      </div>
+
+      <div>
+        <ul class="cred-list">
+          <li><strong>Training and communication.</strong> About thirty years of language, communication and leadership training, in Austria, the US, Germany and Spain.</li>
+          <li><strong>Programme design.</strong> Complete programmes written from scratch: participant manuals, slide decks, trainer notes and practical activities. <a href="recent-work.html#training" class="text-link">Example: Train the Trainer, Dubai →</a></li>
+          <li><strong>Data analytics.</strong> Google Data Analytics Certificate, with projects in SQL, Python, R and Tableau.</li>
+          <li><strong>Practical AI.</strong> AI workflows built and used in my own work with the Claude API. <a href="recent-work.html#projects" class="text-link">See the projects →</a></li>
+        </ul>
       </div>
 
     </div>
@@ -556,35 +569,37 @@
     <div class="about-section-inner reveal">
 
       <div class="section-label-col">
-        <h2 class="sec-title">Four families of programme</h2>
+        <h2 class="sec-title">Three ways I help</h2>
       </div>
 
       <div>
         <p class="body-text">
-          The catalogue splits into four groups. Most engagements draw from more than one.
+          The courses sit on three paths, each with a flagship course to start from.
         </p>
 
-        <div class="analogy-grid analogy-grid-4">
-          <div class="analogy-card">
-            <div class="analogy-lang">Communication</div>
-            <div class="analogy-ai">Presenting for decisions, persuasion and difficult conversations, client and stakeholder communication, strategy, reputation and crisis communication.</div>
-          </div>
-          <div class="analogy-card">
-            <div class="analogy-lang">Leadership and executive</div>
-            <div class="analogy-ai">Message discipline for executives and leaders, and turning internal experts into trainers.</div>
-          </div>
-          <div class="analogy-card">
-            <div class="analogy-lang">AI adoption</div>
-            <div class="analogy-ai">Briefing AI well and checking what it produces, finding the work worth handing to AI, building internal AI champions, and leading teams that hand work to AI.</div>
-          </div>
-          <div class="analogy-card">
-            <div class="analogy-lang">Data storytelling</div>
-            <div class="analogy-ai">Presenting analysis to decision-makers, and writing reports and dashboards that people understand and act on.</div>
-          </div>
+        <div class="analogy-grid">
+          <a class="analogy-card path-card" href="courses.html#explain">
+            <div class="analogy-stage">Explain</div>
+            <div class="analogy-lang">Technical communication and data storytelling</div>
+            <div class="analogy-ai">For engineers, IT and data specialists who need a decision from people outside their field.</div>
+            <div class="path-flagship">Flagship: From Analysis to Action</div>
+          </a>
+          <a class="analogy-card path-card" href="courses.html#lead">
+            <div class="analogy-stage">Lead</div>
+            <div class="analogy-lang">Leadership for technical professionals</div>
+            <div class="analogy-ai">For technical experts stepping up to lead a team, and the managers who carry decisions and change to their people.</div>
+            <div class="path-flagship">Flagship: From Expert to Leader</div>
+          </a>
+          <a class="analogy-card path-card" href="courses.html#adopt">
+            <div class="analogy-stage">Adopt</div>
+            <div class="analogy-lang">Practical AI adoption</div>
+            <div class="analogy-ai">For organisations whose people have AI tools but haven&#x27;t yet changed how they work.</div>
+            <div class="path-flagship">Flagship: Briefing AI Well</div>
+          </a>
         </div>
 
         <p class="body-text">
-          Delivered in English, in-house or online. Course outlines available upon request. <a href="courses.html" class="text-link">Browse the catalogue →</a>
+          Delivered in English, in-house or online. Course outlines available upon request. <a href="courses.html" class="text-link">Browse the courses →</a>
         </p>
       </div>
 
