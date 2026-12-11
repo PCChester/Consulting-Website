@@ -728,8 +728,11 @@
   .h-placeholder { border: 1.5px dashed var(--border-mid); border-radius: 6px; background: var(--paper-warm); color: var(--ink-muted); font-size: 0.92rem; line-height: 1.6; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
   .h-about .h-placeholder { aspect-ratio: 4 / 3; }
 
-  .h-quotes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 3rem; }
-  .h-quotes .h-placeholder { min-height: 180px; }
+  .h-quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; margin-top: 3rem; border-top: 1.5px solid var(--ink); padding-top: 2rem; }
+  .h-quote { margin: 0; display: flex; flex-direction: column; }
+  .h-quote blockquote { font-family: var(--serif); font-style: italic; font-size: 1.08rem; line-height: 1.65; color: var(--ink); border-left: 2px solid var(--accent); padding-left: 1.2rem; flex: 1; }
+  .h-quote figcaption { margin-top: 1.1rem; padding-left: 1.2rem; font-size: 0.88rem; line-height: 1.5; color: var(--ink-muted); }
+  .h-quote figcaption strong { display: block; font-weight: 600; color: var(--ink); }
 
   .h-close { background: var(--ink); color: var(--paper); padding: 5.5rem 0; }
   .h-close .h-wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 4rem; align-items: end; }
@@ -877,18 +880,27 @@
   </div>
 </section>
 
-<!-- TESTIMONIALS hidden until real ones arrive; remove this comment wrapper to show them
-
+<!-- TESTIMONIALS: three on the homepage, all of them on recent-work.html#testimonials -->
 <section class="h-section" id="testimonials">
   <div class="h-wrap">
-    <h2>What participants say</h2>
+    <h2>What clients say</h2>
     <div class="h-quotes">
-      <div class="h-placeholder">Testimonial 1 goes here: quote, name, role, organisation</div>
-      <div class="h-placeholder">Testimonial 2 goes here: quote, name, role, organisation</div>
+      <figure class="h-quote">
+        <blockquote>“As an agricultural engineer working in purchasing, I need to negotiate with suppliers and explain the baking process, the raw materials we work with and the industrial machinery involved. Chris coached me on exactly that, using my own work.”</blockquote>
+        <figcaption><strong>Paco Martí</strong>Purchasing Manager, Bakery, Mercadona</figcaption>
+      </figure>
+      <figure class="h-quote">
+        <blockquote>“People come to us for English. What they actually need is to hold their own in a negotiation, run a meeting or handle a disagreement in a second language without freezing up. Chris got that from the start.”</blockquote>
+        <figcaption><strong>Robert Beard</strong>Director, Talk Business Languages, Valencia</figcaption>
+      </figure>
+      <figure class="h-quote">
+        <blockquote>“What particularly distinguishes Chris is his exceptional ability to create an engaging, dynamic, and interactive learning environment.”</blockquote>
+        <figcaption><strong>Benedict Lawrence</strong>Training Program Manager, XCalibre Training Centre, Dubai</figcaption>
+      </figure>
     </div>
+    <p class="h-format"><a href="recent-work.html#testimonials" style="color:var(--accent);font-weight:500;text-decoration:none">Read them in full →</a></p>
   </div>
 </section>
--->
 
 <!-- CLOSING -->
 <section class="h-close">
