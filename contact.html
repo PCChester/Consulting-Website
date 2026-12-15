@@ -329,7 +329,8 @@
   .nav-toggle { display: none; background: none; border: 0; padding: 0.4rem; margin-right: -0.4rem; cursor: pointer; color: var(--ink); }
   .nav-toggle svg { width: 26px; height: 26px; display: block; }
   .nav-toggle .i-close { display: none; }
-  @media (max-width: 840px) {
+  @media (max-width: 1000px) {
+    .nav-links { display: none; }
     .nav-toggle { display: inline-flex; }
     nav.nav-open .nav-toggle .i-open { display: none; }
     nav.nav-open .nav-toggle .i-close { display: block; }
@@ -355,7 +356,7 @@
     nav.nav-open .nav-links .nav-chat { display: block; text-align: center; margin-top: 1rem; padding: 0.75rem 1rem; }
     nav.nav-open .nav-links .nav-lang { display: inline-block; margin-top: 0.9rem; }
   }
-  @media (min-width: 841px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
+  @media (min-width: 1001px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
 
   /* ── ENTRY POINTS ── */
   .entry-jump { list-style: none; display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
@@ -413,6 +414,7 @@
     </li>
     <li><a href="advisory.html">Advisory</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
+    <li><a href="/insights/">Insights</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="training-providers.html">Training providers</a></li>
     <li><a href="contact.html" class="active">Contact</a></li>
@@ -495,7 +497,7 @@
         <li>When you'd like it to happen</li>
       </ul>
       <a class="entry-btn" href="mailto:chris@chrischesterconsulting.com?subject=Training%20enquiry">Email about your team →</a>
-      <p class="entry-note">Or start with the <a href="advisory.html" class="text-link">free 60-minute online session</a>.</p>
+      <p class="entry-note">Or start with the <a href="advisory.html#free-session" class="text-link">free 1-hour session</a>, online or in person in the Valencia area.</p>
     </div>
 
     <div class="entry reveal" id="providers">
@@ -523,6 +525,7 @@
     <ul class="foot-links">
     <li><a href="courses.html">Courses</a></li>
     <li><a href="advisory.html">Advisory</a></li>
+    <li><a href="/insights/">Insights</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
     <li><a href="faq.html">FAQ</a></li>

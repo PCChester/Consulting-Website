@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3ZNZ5H494K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3ZNZ5H494K');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="mailto:"]');
+    if (a) gtag('event', 'contact_email_click', { link_location: location.pathname });
+    var li = e.target.closest('a[href*="linkedin.com/in/"]');
+    if (li) gtag('event', 'contact_linkedin_click', { link_location: location.pathname });
+  });
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From finding to recommendation: what a director needs to say yes — Chris Chester</title>
+<meta name="description" content="A finding tells a director what is happening. A recommendation gives them something to approve. Here is how to get from one to the other.">
+<link rel="canonical" href="https://chrischesterconsulting.com/insights/finding-to-recommendation">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Chris Chester">
+<meta property="og:title" content="From finding to recommendation: what a director needs to say yes">
+<meta property="og:description" content="A finding tells a director what is happening. A recommendation gives them something to approve. Here is how to get from one to the other.">
+<meta property="og:url" content="https://chrischesterconsulting.com/insights/finding-to-recommendation">
+<meta property="og:image" content="https://chrischesterconsulting.com/images/insights/finding-to-recommendation.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="From finding to recommendation: what a director needs to say yes">
+<meta property="article:published_time" content="2026-12-15">
+<meta property="article:author" content="Chris Chester">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="From finding to recommendation: what a director needs to say yes">
+<meta name="twitter:description" content="A finding tells a director what is happening. A recommendation gives them something to approve. Here is how to get from one to the other.">
+<meta name="twitter:image" content="https://chrischesterconsulting.com/images/insights/finding-to-recommendation.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:        #1c1a16;
+    --ink-muted:  #58534d;
+    --ink-faint:  #9a9590;
+    --paper:      #faf8f3;
+    --paper-warm: #f3ede2;
+    --card:       #ffffff;
+    --accent:     #c05c2b;
+    --accent-lt:  #f0dfd4;
+    --accent-dk:  #8c3d18;
+    --border:     #e0dbd2;
+    --border-mid: #c8c2b6;
+    --serif: 'Lora', Georgia, serif;
+    --sans:  'DM Sans', system-ui, sans-serif;
+    --mono:  'DM Mono', monospace;
+    --page-max: 1080px;
+    --page-pad: 6%;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--sans);
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(250,248,243,0.94);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 var(--page-pad);
+    height: 60px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-brand {
+    font-family: var(--serif);
+    font-size: 2.6rem; font-weight: 600;
+    color: var(--ink); text-decoration: none; letter-spacing: -0.025em;
+    line-height: 1.1;
+  }
+  .nav-brand em { color: var(--accent); font-style: normal; }
+  .nav-brand span {
+    display: block;
+    font-family: var(--mono);
+    font-size: 0.6rem; font-weight: 400;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--ink-faint); margin-top: 2px;
+  }
+  @media (max-width: 768px) {
+    .nav-brand span { display: none; }
+  }
+  .nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.875rem; color: var(--ink-muted);
+    text-decoration: none; transition: color 0.18s;
+  }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-links a.active { color: var(--ink); font-weight: 500; }
+  .nav-chat {
+    background: var(--ink) !important; color: #fff !important;
+    padding: 0.38rem 1rem; border-radius: 4px;
+    font-weight: 500 !important; transition: background 0.18s !important;
+  }
+  .nav-chat:hover { background: var(--accent) !important; }
+  .nav-lang { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.22rem 0.55rem; border-radius: 3px; border: 1px solid var(--border-mid) !important; color: var(--ink-faint) !important; text-decoration: none; }
+  .nav-lang:hover { border-color: var(--accent) !important; color: var(--accent) !important; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--paper-warm); border-top: 1px solid var(--border);
+    padding: 2.25rem var(--page-pad);
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 1rem;
+  }
+  .foot-brand { font-family: var(--serif); font-size: 0.92rem; font-weight: 600; color: var(--ink); }
+  .foot-sub { font-size: 0.76rem; color: var(--ink-faint); margin-top: 0.18rem; font-weight: 300; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 1.4rem; list-style: none; }
+  .foot-links a { font-size: 0.8rem; color: var(--ink-muted); text-decoration: none; transition: color 0.18s; }
+  .foot-links a:hover { color: var(--accent); }
+  .foot-social{display:flex;gap:0.85rem;align-items:center;}
+  .foot-social a{color:var(--ink-faint);text-decoration:none;display:inline-flex;transition:color 0.18s;}
+  .foot-social a:hover{color:var(--accent);}
+  .foot-social svg{width:14px;height:14px;}
+
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 840px) {
+    :root { --page-pad: 5%; }
+    .nav-links { display: none; }
+    .nav-brand { font-size: 1.8rem; }
+    footer { flex-direction: column; align-items: flex-start; }
+  }
+
+  .sec-eyebrow {
+    font-family: var(--mono);
+    font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.13em;
+    color: var(--accent);
+    display: flex; align-items: center; gap: 0.55rem;
+    margin-bottom: 1rem;
+  }
+  .sec-eyebrow::before {
+    content: ''; width: 20px; height: 1px; background: var(--accent); flex-shrink: 0;
+  }
+  .sec-headline {
+    font-family: var(--serif);
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    font-weight: 600; line-height: 1.2;
+    letter-spacing: -0.025em; color: var(--ink);
+    margin-bottom: 0.5rem;
+  }
+  .section-wrap {
+    max-width: var(--page-max);
+    margin: 0 auto;
+    padding: 0 var(--page-pad);
+  }
+  /* ── COURSES DROPDOWN ── */
+  .nav-dd { position: relative; display: flex; align-items: center; height: 60px; }
+  .nav-dd > a::after { content: ' ▾'; font-size: 0.7em; color: var(--ink-faint); }
+  .nav-dd-menu {
+    display: none; position: absolute; top: 100%; left: -1rem; min-width: 250px;
+    list-style: none; background: var(--card, #fff); border: 1px solid var(--border);
+    border-radius: 6px; padding: 0.45rem 0; box-shadow: 0 10px 28px rgba(28,26,22,0.09); z-index: 120;
+  }
+  .nav-dd:hover .nav-dd-menu, .nav-dd:focus-within .nav-dd-menu { display: block; }
+  .nav-dd-menu a {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding: 0.55rem 1rem; font-size: 0.85rem; color: var(--ink-muted); text-decoration: none; white-space: nowrap;
+  }
+  .nav-dd-menu a:hover { background: var(--paper-warm); color: var(--ink); }
+  .nav-soon {
+    font-size: 0.72rem; font-weight: 500;
+    color: #2a7a6a; background: #d0ebe7; border-radius: 3px; padding: 0.12rem 0.45rem;
+  }
+
+  /* ── PHONE MENU ── */
+  .nav-toggle { display: none; background: none; border: 0; padding: 0.4rem; margin-right: -0.4rem; cursor: pointer; color: var(--ink); }
+  .nav-toggle svg { width: 26px; height: 26px; display: block; }
+  .nav-toggle .i-close { display: none; }
+  @media (max-width: 1000px) {
+    .nav-links { display: none; }
+    .nav-toggle { display: inline-flex; }
+    nav.nav-open .nav-toggle .i-open { display: none; }
+    nav.nav-open .nav-toggle .i-close { display: block; }
+    nav.nav-open .nav-links {
+      display: flex; flex-direction: column; align-items: stretch; gap: 0;
+      position: absolute; top: 100%; left: 0; right: 0;
+      background: var(--paper); border-bottom: 1px solid var(--border);
+      box-shadow: 0 14px 30px rgba(28,26,22,0.10);
+      padding: 0.25rem var(--page-pad) 1.25rem;
+      max-height: calc(100vh - 60px); overflow-y: auto;
+    }
+    nav.nav-open .nav-links > li > a:not(.nav-chat):not(.nav-lang) {
+      display: block; padding: 0.85rem 0; font-size: 1rem; color: var(--ink);
+      border-bottom: 1px solid var(--border);
+    }
+    nav.nav-open .nav-dd { display: block; height: auto; }
+    nav.nav-open .nav-dd > a::after { content: ''; }
+    nav.nav-open .nav-dd-menu {
+      display: block; position: static; min-width: 0; box-shadow: none; border: 0;
+      border-bottom: 1px solid var(--border); border-radius: 0; background: transparent; padding: 0.25rem 0 0.5rem 1rem;
+    }
+    nav.nav-open .nav-dd-menu a { padding: 0.5rem 0; font-size: 0.92rem; }
+    nav.nav-open .nav-links .nav-chat { display: block; text-align: center; margin-top: 1rem; padding: 0.75rem 1rem; }
+    nav.nav-open .nav-links .nav-lang { display: inline-block; margin-top: 0.9rem; }
+  }
+
+  @media (min-width: 1001px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
+
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .explain { --pillar: #c05c2b; } .lead { --pillar: #b87c2a; } .adopt { --pillar: #2a7a6a; }
+  .in-kicker { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.06em; color: var(--ink); display: flex; align-items: center; gap: 0.6rem; }
+  .in-kicker::before { content: ''; width: 22px; height: 4px; background: var(--pillar); flex-shrink: 0; }
+  .in-meta { font-size: 0.85rem; color: var(--ink-muted); }
+
+  .art { max-width: 700px; margin: 0 auto; padding: 4rem 1.4rem 5rem; }
+  .art-head h1 { font-family: var(--serif); font-size: clamp(1.9rem, 4.4vw, 2.75rem); font-weight: 600; line-height: 1.18; letter-spacing: -0.025em; margin: 1.1rem 0 1rem; text-wrap: balance; }
+  .art-stand { font-size: 1.17rem; line-height: 1.65; color: var(--ink-muted); }
+  .art-by { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; margin-top: 1.6rem; padding: 0.9rem 0; border-top: 1px solid var(--border-mid); border-bottom: 1px solid var(--border-mid); font-size: 0.9rem; color: var(--ink-muted); }
+  .art-by strong { font-weight: 500; color: var(--ink); }
+  .art a.lnk, .art-body a { color: var(--accent-dk); text-underline-offset: 3px; }
+  .art-body { font-size: 1.08rem; line-height: 1.75; margin-top: 2.2rem; }
+  .art-body p, .art-body ul, .art-body blockquote { margin-bottom: 1.2rem; }
+  .art-body h2 { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; line-height: 1.3; letter-spacing: -0.015em; margin: 2.6rem 0 0.8rem; }
+  .art-body strong { font-weight: 500; }
+  .art-body ul { padding-left: 1.2rem; }
+  .art-body li { margin-bottom: 0.5rem; }
+  .art-body li::marker { color: var(--pillar); }
+  .art-body blockquote { background: var(--paper-warm); border-radius: 6px; padding: 1.2rem 1.4rem; font-family: var(--serif); font-size: 1.04rem; line-height: 1.7; }
+  .art-body blockquote p { margin: 0; }
+  .art-rel { margin-top: 3rem; border: 1px solid var(--border-mid); border-radius: 8px; background: var(--card); padding: 1.4rem 1.5rem; }
+  .art-rel h2 { font-size: 0.9rem; font-weight: 500; color: var(--ink-muted); margin-bottom: 0.6rem; }
+  .art-rel a { display: block; text-decoration: none; color: var(--ink); padding: 0.35rem 0; }
+  .art-rel a b { font-family: var(--serif); font-size: 1.12rem; font-weight: 600; }
+  .art-rel a:hover b { color: var(--accent); }
+  .art-rel a span { display: block; font-size: 0.92rem; color: var(--ink-muted); }
+  .art-cta { margin-top: 1.25rem; background: var(--paper-warm); border-radius: 8px; padding: 1.8rem 1.5rem; }
+  .art-cta h2 { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; line-height: 1.35; }
+  .art-cta p { color: var(--ink-muted); margin-top: 0.4rem; }
+  .art-cta div { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.3rem; margin-top: 1.2rem; }
+  .art-btn { background: var(--accent); color: #fff; text-decoration: none; font-size: 0.95rem; font-weight: 500; padding: 0.8rem 1.3rem; border-radius: 4px; }
+  .art-btn:hover { background: var(--accent-dk); }
+  .art-end { margin-top: 2.2rem; font-size: 0.95rem; color: var(--ink-muted); line-height: 1.7; }
+  .art-end p + p { margin-top: 0.9rem; }
+  @media (max-width: 600px) { .art { padding-top: 2.6rem; } .art-body { font-size: 1.04rem; } }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-brand" href="/"><em>Chris</em> Chester<span>Communication &amp; Leadership Training</span></a>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu" data-open="Open menu" data-close="Close menu"><svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <ul class="nav-links" id="site-menu">
+    <li><a href="/">Home</a></li>
+    <li class="nav-dd"><a href="/courses.html">Courses</a>
+    <ul class="nav-dd-menu">
+      <li><a href="/courses.html#explain">Explain: communication and data</a></li>
+      <li><a href="/courses.html#lead">Lead: leadership</a></li>
+      <li><a href="/courses.html#adopt">Adopt: AI adoption</a></li>
+    </ul>
+    </li>
+    <li><a href="/advisory.html">Advisory</a></li>
+    <li><a href="/recent-work.html">Recent work</a></li>
+    <li><a href="/insights/" class="active">Insights</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/training-providers.html">Training providers</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+    <!-- ES hidden until the Spanish pages are rewritten: <li><a href="/es/index.html" class="nav-lang">ES</a></li> -->
+  </ul>
+</nav>
+
+<main>
+<article class="art explain">
+  <header class="art-head">
+    <p class="in-kicker">Explain</p>
+    <h1>From finding to recommendation: what a director needs to say yes</h1>
+    <p class="art-stand">A finding tells a director what is happening. A recommendation gives them something to approve. Here is how to get from one to the other.</p>
+    <div class="art-by"><span><strong>Chris Chester</strong> · <time datetime="2026-12-15">15 December 2026</time> · 4 min read</span><a class="lnk" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchrischesterconsulting.com%2Finsights%2Ffinding-to-recommendation" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </header>
+  <div class="art-body">
+<p>You’ve probably sat in this meeting. Someone presents a solid piece of analysis. The charts are clear and the numbers hold up. At the end the director says “Very interesting, thank you”, asks for one more breakdown, and moves on to the next item.</p>
+<p>Nobody said no. Nobody decided anything either, and the same slides will be back next month.</p>
+<p>It’s easy to conclude that the director didn’t understand the data. Before you settle on that, check something simpler: did anyone tell them what to do about it? A finding says what is happening. A recommendation says what you think should be done, what it would take and how sure you are. If you stop at the finding, you leave the director to do the last step alone, in a meeting, with less knowledge of the subject than you have.</p>
+<h2>The same analysis, twice</h2>
+<p>Imagine an analyst at a manufacturing company who has been looking at unplanned stops on two production lines. Her last slide says:</p>
+<blockquote><p>Line 2 accounts for most of our unplanned stops. Most of those happen in the hours after a changeover, and each shift does the changeover differently.</p></blockquote>
+<p>That’s clear, and it’s useful. Now put yourself in the director’s chair. Is she asking for new equipment? For more people? For permission to keep looking? The safe answer is “Very interesting, thank you”.</p>
+<p>Here is the same analysis as a recommendation:</p>
+<blockquote><p>I recommend a six-week trial of one standard changeover routine on Line 2, starting in March. Most of our unplanned stops there come in the hours after a changeover, and each shift does the changeover differently. I’m confident about that pattern. I’m less sure that a standard routine will fix it, so I’d like to test it before we spend anything on equipment. If we do nothing, I expect the stops to continue. I need two hours from each shift lead, and a yes or no today.</p></blockquote>
+<p>The analysis hasn’t changed. The director now has something to agree to, or to argue with. Either is better than another breakdown.</p>
+<h2>Start from the decision</h2>
+<p>Before you open the slides, finish this sentence: “After this meeting, I want this person to decide whether to…”</p>
+<p>If you can’t finish it, you may have an update rather than a proposal. That’s fine, but say so at the start, so nobody spends the meeting waiting for the point. If you can finish it, check that the decision really belongs to the person in the room. A good recommendation made to someone who can’t approve it is still a wasted meeting.</p>
+<h2>Lead with the recommendation</h2>
+<p>Specialists are trained to show their working: the question, the data, the method, the result. That’s the order in which you found the answer. It isn’t the order in which someone else can use it.</p>
+<p>Put the recommendation first, then the two or three reasons that carry it, then stop. Keep the method ready for whoever asks.</p>
+<p>This can feel exposed, because people may disagree in the first minute. Let them. If there’s a serious objection, you want to hear it while there’s still time to deal with it, not in the last two minutes.</p>
+<h2>Be honest about uncertainty</h2>
+<p>There are two easy ways to get this wrong. One is to bury the recommendation under so many caveats that nobody can find it. The other is to leave the doubts out and hope nobody asks.</p>
+<p>Try sorting them into three short sentences instead:</p>
+<ul>
+  <li><strong>What we know.</strong> The stops cluster after changeovers.</li>
+  <li><strong>What we’re assuming.</strong> The differences between shifts are part of the cause.</li>
+  <li><strong>What would change my mind.</strong> The stops continue once every shift works the same way.</li>
+</ul>
+<p>Then say whether the uncertainty matters to the decision. “The true figure could be higher or lower, but the trial makes sense either way” helps a director far more than a margin of error with no comment.</p>
+<h2>Make the ask clear</h2>
+<p>“Any questions?” is a weak way to finish. End with a request instead. Say what you need, from whom, how much of it and by when.</p>
+<p>Include what happens if the answer is no. Doing nothing is always one of the options, so give it an honest line of its own. Sometimes it’s the right choice, and saying so makes the rest of your case easier to believe.</p>
+<h2>“But it’s not my job to recommend”</h2>
+<p>Some specialists feel that recommending goes beyond their role: they supply the analysis, and management decides. Management still decides. The director may know about a budget freeze or a contract that you don’t, and may turn you down for good reasons. A recommendation gives them a starting point. It doesn’t take the decision away.</p>
+<p>If you honestly don’t have a view, offer two options and say what would make you choose each one.</p>
+<h2>Before your next presentation</h2>
+<p>Read your last slide and try to answer these questions from it:</p>
+<ul>
+  <li>What do you want me to do?</li>
+  <li>Why this, and not something else?</li>
+  <li>What will it take?</li>
+  <li>How sure are you?</li>
+  <li>What happens if we do nothing?</li>
+  <li>When do you need an answer?</li>
+</ul>
+<p>If the answers are there, move that slide to the front. If they aren’t, keep writing until you have a sentence that someone could say yes to. Once you have the yes, the same clarity helps when you <a href="/insights/delegating-is-briefing">hand the work to someone else</a>.</p>
+  </div>
+  <aside class="art-rel">
+    <h2>Related course</h2>
+    <a href="/courses.html#from-analysis-to-action"><b>From Analysis to Action →</b><span>Presenting findings decision-makers act on.</span></a>
+  </aside>
+  <section class="art-cta">
+    <h2>Got a finding that isn’t turning into a decision?</h2>
+    <p>Bring it to a free session and we’ll work on the recommendation together.</p>
+    <div><a class="art-btn" href="/contact.html#organisations">Book a free 1-hour session</a><a class="lnk" href="/advisory.html#half-day">or see the half-day seminar</a></div>
+  </section>
+  <div class="art-end">
+    <p>Chris Chester has spent thirty years on one problem: helping people be understood when it matters. He is a consultant and trainer based in Valencia, Spain. <a class="lnk" href="/about.html">More about Chris</a></p>
+    <p><a class="lnk" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchrischesterconsulting.com%2Finsights%2Ffinding-to-recommendation" target="_blank" rel="noopener">Share on LinkedIn</a> · <a class="lnk" href="/insights/">All articles</a></p>
+  </div>
+</article>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="foot-brand">Chris Chester</div>
+    <div class="foot-sub">Communication &amp; Leadership Training · Valencia, Spain</div>
+  </div>
+    <ul class="foot-links">
+    <li><a href="/courses.html">Courses</a></li>
+    <li><a href="/advisory.html">Advisory</a></li>
+    <li><a href="/insights/">Insights</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/recent-work.html">Recent work</a></li>
+    <li><a href="/faq.html">FAQ</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+    <li><a href="/training-providers.html">Training providers</a></li>
+  </ul>
+  <div class="foot-social">
+    <a href="https://x.com/ChrisChes" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.912-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a href="https://www.linkedin.com/in/peter-christopher-chester-8b262353/" target="_blank" rel="noopener" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    <a href="https://www.instagram.com/christopher_chester4056/" target="_blank" rel="noopener" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+    <a href="https://github.com/PCChester" target="_blank" rel="noopener" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+    <a href="https://www.reddit.com/user/chrischester2205/" target="_blank" rel="noopener" title="Reddit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg></a>
+    <a href="https://bsky.app/profile/udou82.bsky.social" target="_blank" rel="noopener" title="Bluesky"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.204-.659-.299-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8z"/></svg></a>
+  </div>
+</footer>
+<div style="background:var(--paper-warm);border-top:1px solid var(--border);padding:0.65rem var(--page-pad);display:flex;justify-content:space-between;align-items:center;font-family:'DM Mono',monospace;font-size:0.62rem;color:#9a9590;letter-spacing:0.05em;">
+  <span>© 2026 Chris Chester. All rights reserved.</span>
+  <a href="/privacy.html" style="color:#9a9590;text-decoration:none;">Privacy &amp; Terms</a>
+</div>
+
+
+<script>
+(function () {
+  var nav = document.querySelector('nav'), btn = nav && nav.querySelector('.nav-toggle');
+  if (!btn) return;
+  function set(open) {
+    nav.classList.toggle('nav-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? btn.dataset.close : btn.dataset.open);
+  }
+  btn.addEventListener('click', function () { set(!nav.classList.contains('nav-open')); });
+  nav.querySelectorAll('.nav-links a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+})();
+</script>
+</body>
+</html>

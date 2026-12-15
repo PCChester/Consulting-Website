@@ -326,7 +326,8 @@
   .nav-toggle { display: none; background: none; border: 0; padding: 0.4rem; margin-right: -0.4rem; cursor: pointer; color: var(--ink); }
   .nav-toggle svg { width: 26px; height: 26px; display: block; }
   .nav-toggle .i-close { display: none; }
-  @media (max-width: 840px) {
+  @media (max-width: 1000px) {
+    .nav-links { display: none; }
     .nav-toggle { display: inline-flex; }
     nav.nav-open .nav-toggle .i-open { display: none; }
     nav.nav-open .nav-toggle .i-close { display: block; }
@@ -393,7 +394,7 @@
     .pg-list li { grid-template-columns: 1fr; gap: 0.35rem; }
   }
   @media (max-width: 520px) { .pg-steps { grid-template-columns: 1fr; } }
-  @media (min-width: 841px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
+  @media (min-width: 1001px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
 </style>
 </head>
 <body>
@@ -413,6 +414,7 @@
     </li>
     <li><a href="advisory.html">Advisory</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
+    <li><a href="/insights/">Insights</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="training-providers.html" class="active">Training providers</a></li>
     <li><a href="contact.html">Contact</a></li>
@@ -488,6 +490,7 @@
     <ul class="foot-links">
     <li><a href="courses.html">Courses</a></li>
     <li><a href="advisory.html">Advisory</a></li>
+    <li><a href="/insights/">Insights</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
     <li><a href="faq.html">FAQ</a></li>

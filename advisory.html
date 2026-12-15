@@ -18,7 +18,7 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Advisory — Chris Chester</title>
-<meta name="description" content="Communication and AI adoption advisory for technical teams: a free 60-minute session, a Technical Communication Audit, an AI Adoption Review and ongoing advice.">
+<meta name="description" content="Communication and AI adoption advisory for technical teams: a free 1-hour session, half-day seminars, a Technical Communication Audit, an AI Adoption Review and ongoing advice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -326,7 +326,8 @@
   .nav-toggle { display: none; background: none; border: 0; padding: 0.4rem; margin-right: -0.4rem; cursor: pointer; color: var(--ink); }
   .nav-toggle svg { width: 26px; height: 26px; display: block; }
   .nav-toggle .i-close { display: none; }
-  @media (max-width: 840px) {
+  @media (max-width: 1000px) {
+    .nav-links { display: none; }
     .nav-toggle { display: inline-flex; }
     nav.nav-open .nav-toggle .i-open { display: none; }
     nav.nav-open .nav-toggle .i-close { display: block; }
@@ -364,6 +365,8 @@
   .pg-steps p { font-size: 0.9rem; line-height: 1.65; color: var(--ink-muted); font-weight: 300; }
   .pg-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
   .pg-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.75rem 1.6rem 1.5rem; }
+  .pg-wide { grid-column: 1 / -1; }
+  .pg-card[id] { scroll-margin-top: 84px; }
   .pg-card.is-entry { border-left: 4px solid var(--accent); }
   .pg-card h3 { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; color: var(--ink); letter-spacing: -0.015em; }
   .pg-tag { display: inline-block; font-size: 0.75rem; font-weight: 500; color: #2a7a6a; background: #d0ebe7; border-radius: 3px; padding: 0.2rem 0.5rem; margin-bottom: 0.8rem; }
@@ -391,7 +394,7 @@
     .pg-list li { grid-template-columns: 1fr; gap: 0.35rem; }
   }
   @media (max-width: 520px) { .pg-steps { grid-template-columns: 1fr; } }
-  @media (min-width: 841px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
+  @media (min-width: 1001px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
 </style>
 </head>
 <body>
@@ -411,6 +414,7 @@
     </li>
     <li><a href="advisory.html" class="active">Advisory</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
+    <li><a href="/insights/">Insights</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="training-providers.html">Training providers</a></li>
     <li><a href="contact.html">Contact</a></li>
@@ -429,7 +433,7 @@
 
     <h2 class="pg-h2 reveal">How it works</h2>
     <ol class="pg-steps reveal">
-      <li><h3>A conversation</h3><p>A free 60-minute session on the problem you're seeing.</p></li>
+      <li><h3>A conversation</h3><p>A free 1-hour session on the problem you're seeing.</p></li>
       <li><h3>A review</h3><p>I look at the real work: documents, meetings and the people involved.</p></li>
       <li><h3>Recommendations</h3><p>What to change first, and whether training is the answer.</p></li>
       <li><h3>Training and follow-up</h3><p>Workshops built on what the review found, and support afterwards.</p></li>
@@ -437,11 +441,18 @@
 
     <h2 class="pg-h2 reveal">Ways to start</h2>
     <div class="pg-cards">
-      <article class="pg-card is-entry reveal">
+      <article class="pg-card is-entry reveal" id="free-session">
         <span class="pg-tag">Free</span>
-        <h3>60-minute online session</h3>
+        <h3>1-hour session</h3>
         <p class="pg-promise">One real problem, worked on together.</p>
         <p class="pg-text" style="margin-top:0.9rem">A working session with you or your team: a report that isn't landing, a new manager who's struggling, an AI rollout that has stalled. You leave with a clear view of what's going wrong and two or three things to try. If it makes sense to go further, I'll tell you what that would look like.</p>
+        <p class="pg-note">Online, or in person in the Valencia area. Free, with no obligation.</p>
+      </article>
+      <article class="pg-card reveal" id="half-day">
+        <h3>Half-day seminar</h3>
+        <p class="pg-promise">One topic, one team, half a day.</p>
+        <p class="pg-text" style="margin-top:0.9rem">If training is the answer, this is the simplest place to start. Choose any topic from the <a href="courses.html" style="color:var(--accent)">course catalogue</a> and I'll build the session around your team's own work, for up to 12 people. If the team needs more time afterwards, the same topic runs as a 1, 2 or 3-day workshop.</p>
+        <p class="pg-note">Online, or in person in the Valencia area. Delivered in English.</p>
       </article>
       <article class="pg-card reveal">
         <h3>Technical Communication Audit</h3>
@@ -462,13 +473,13 @@
         <p class="pg-text">A short report on where AI is helping, where it adds rework or risk, and what's blocking wider use, with a plan covering guidelines, briefing habits, internal champions and training.</p>
         <p class="pg-note">I don't build or configure tools. This is about how people use them.</p>
       </article>
-      <article class="pg-card reveal">
+      <article class="pg-card pg-wide reveal">
         <h3>Ongoing advice</h3>
         <p class="pg-promise">Support while the plan is put into practice.</p>
         <p class="pg-text" style="margin-top:0.9rem">Regular check-ins with the manager, a review of key materials before they go out, and short online refreshers for the team. Agreed month by month.</p>
       </article>
     </div>
-    <p class="pg-note reveal">Training itself is in the <a href="courses.html" style="color:var(--accent)">course catalogue</a>: half-day online seminars and 1, 2 or 3-day workshops, in-house or online.</p>
+    <p class="pg-note reveal">Training itself is in the <a href="courses.html" style="color:var(--accent)">course catalogue</a>: half-day seminars and 1, 2 or 3-day workshops.</p>
   </div>
 </section>
 
@@ -476,7 +487,7 @@
   <div class="section-wrap">
     <div>
       <h2>Not sure which you need?</h2>
-      <p>Start with the free 60-minute session. Tell me what's happening in your team and we'll find the first thing worth fixing.</p>
+      <p>Start with the free 1-hour session. Tell me what's happening in your team and we'll find the first thing worth fixing.</p>
     </div>
     <a href="contact.html#organisations" class="pg-btn">Discuss a communication problem</a>
   </div>
@@ -491,6 +502,7 @@
     <ul class="foot-links">
     <li><a href="courses.html">Courses</a></li>
     <li><a href="advisory.html">Advisory</a></li>
+    <li><a href="/insights/">Insights</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
     <li><a href="faq.html">FAQ</a></li>

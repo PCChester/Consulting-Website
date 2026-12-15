@@ -326,7 +326,8 @@
   .nav-toggle { display: none; background: none; border: 0; padding: 0.4rem; margin-right: -0.4rem; cursor: pointer; color: var(--ink); }
   .nav-toggle svg { width: 26px; height: 26px; display: block; }
   .nav-toggle .i-close { display: none; }
-  @media (max-width: 840px) {
+  @media (max-width: 1000px) {
+    .nav-links { display: none; }
     .nav-toggle { display: inline-flex; }
     nav.nav-open .nav-toggle .i-open { display: none; }
     nav.nav-open .nav-toggle .i-close { display: block; }
@@ -352,7 +353,7 @@
     nav.nav-open .nav-links .nav-chat { display: block; text-align: center; margin-top: 1rem; padding: 0.75rem 1rem; }
     nav.nav-open .nav-links .nav-lang { display: inline-block; margin-top: 0.9rem; }
   }
-  @media (min-width: 841px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
+  @media (min-width: 1001px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
 </style>
 </head>
 <body>
@@ -372,6 +373,7 @@
     </li>
     <li><a href="advisory.html">Advisory</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
+    <li><a href="/insights/">Insights</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="training-providers.html">Training providers</a></li>
     <li><a href="contact.html">Contact</a></li>
@@ -396,7 +398,7 @@
 
         <div class="faq-item">
           <p class="faq-q">How long are the courses, and where do they run?</p>
-          <p class="faq-a">Every course runs as a <strong>half-day online seminar or a 1, 2 or 3-day workshop</strong>, depending on the skills your team needs. Workshops run online or in-house at your premises: in Spain (including Valencia, Madrid and Barcelona) for one day or more, and elsewhere in Europe and the Gulf for two days or more.</p>
+          <p class="faq-a">Every course runs as a <strong>half-day seminar or a 1, 2 or 3-day workshop</strong>, depending on the skills your team needs. Half-days run online, or in person in the Valencia area. Workshops run online or in-house at your premises: in Spain (including Valencia, Madrid and Barcelona) for one day or more, and elsewhere in Europe and the Gulf for two days or more.</p>
         </div>
 
         <div class="faq-item">
@@ -426,7 +428,7 @@
 
         <div class="faq-item">
           <p class="faq-q">What's the first step?</p>
-          <p class="faq-a">A short email: <strong>who the training is for, what they present or write, and where it isn't working.</strong> I'll reply with an honest view and a suggested next step, often a free 60-minute online session. Write to <a href="mailto:chris@chrischesterconsulting.com" style="color:var(--accent);text-decoration:none;">chris@chrischesterconsulting.com</a> or see the <a href="contact.html" style="color:var(--accent);text-decoration:none;">contact page</a>.</p>
+          <p class="faq-a">A short email: <strong>who the training is for, what they present or write, and where it isn't working.</strong> I'll reply with an honest view and a suggested next step, often a free 1-hour session, online or in person in the Valencia area. Write to <a href="mailto:chris@chrischesterconsulting.com" style="color:var(--accent);text-decoration:none;">chris@chrischesterconsulting.com</a> or see the <a href="contact.html" style="color:var(--accent);text-decoration:none;">contact page</a>.</p>
         </div>
 
         <div class="faq-item" id="training-providers">
@@ -448,6 +450,7 @@
     <ul class="foot-links">
     <li><a href="courses.html">Courses</a></li>
     <li><a href="advisory.html">Advisory</a></li>
+    <li><a href="/insights/">Insights</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
     <li><a href="faq.html">FAQ</a></li>

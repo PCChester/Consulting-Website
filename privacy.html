@@ -188,7 +188,8 @@
   .nav-toggle { display: none; background: none; border: 0; padding: 0.4rem; margin-right: -0.4rem; cursor: pointer; color: var(--ink); }
   .nav-toggle svg { width: 26px; height: 26px; display: block; }
   .nav-toggle .i-close { display: none; }
-  @media (max-width: 840px) {
+  @media (max-width: 1000px) {
+    .nav-links { display: none; }
     .nav-toggle { display: inline-flex; }
     nav.nav-open .nav-toggle .i-open { display: none; }
     nav.nav-open .nav-toggle .i-close { display: block; }
@@ -216,7 +217,7 @@
   }
   .nav-lang { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.22rem 0.55rem; border-radius: 3px; border: 1px solid var(--border-mid) !important; color: var(--ink-faint) !important; text-decoration: none; }
   .nav-lang:hover { border-color: var(--accent) !important; color: var(--accent) !important; }
-  @media (min-width: 841px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
+  @media (min-width: 1001px) and (max-width: 1140px) { .nav-links { gap: 1.25rem; } .nav-links a { font-size: 0.82rem; } }
 </style>
 </head>
 <body>
@@ -236,6 +237,7 @@
     </li>
     <li><a href="advisory.html">Advisory</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
+    <li><a href="/insights/">Insights</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="training-providers.html">Training providers</a></li>
     <li><a href="contact.html">Contact</a></li>
@@ -309,6 +311,7 @@
   </div>
   <ul class="foot-links">
     <li><a href="index.html">Home</a></li>
+    <li><a href="/insights/">Insights</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="recent-work.html">Recent work</a></li>
     <li><a href="faq.html">FAQ</a></li>
